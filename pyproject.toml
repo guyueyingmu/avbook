@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "avbook"
+version = "0.1.0"
+description = "AvBook —— 本地 SQLite 媒体库展示站（主库只读展示，支持筛选/搜索/详情/想看/看过/清单/收藏/标签覆盖）"
+readme = "README.md"
+license = "LicenseRef-MITNC-1.1"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [{ name = "kingatnextdoor" }]
+dependencies = ["requests>=2.31"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Internet :: WWW/HTTP :: HTTP Servers",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.6",
+    "mypy>=1.10",
+]
+
+[project.scripts]
+avbook = "avbook.server:main"
+
+[tool.setuptools.packages.find]
+include = ["avbook*"]
+
+[tool.setuptools.package-data]
+avbook = ["static/*", "taxonomy/*.toml", "schema.sql"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+
+[tool.ruff.lint]
+# 聚焦真实代码缺陷：E7（比较/缩进/语句结构）、E9（语法/IO 编译错误）、F（Pyflakes 未定义名/未用变量等）
+select = ["E7", "E9", "F"]
+
+[tool.ruff.lint.per-file-ignores]
+"__init__.py" = ["F401", "F403"]
+
+[tool.mypy]
+python_version = "3.11"
+ignore_missing_imports = true
+follow_imports = "silent"

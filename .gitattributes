@@ -1,0 +1,10 @@
+# 统一使用 LF 行尾（Windows / macOS / Linux 一致）
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.webp binary

@@ -1,0 +1,20 @@
+# 供 ripgrep / 代码检索工具（含 AI agent）忽略的大文件与生成物（不影响 git 追踪）
+data/
+.venv/
+build/
+dist/
+*.egg-info/
+__pycache__/
+*.pyc
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+# 压缩后的第三方库与二进制资源：不要整读
+avbook/static/hls.min.js
+avbook/static/*.ico
+# 运行期/备份数据库
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.bak*

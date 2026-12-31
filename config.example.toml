@@ -1,0 +1,62 @@
+# 本地展示站配置文件示例（复制为 config.toml 后按需修改；config.toml 已被 .gitignore 忽略）
+# [site] 修改后需重启服务生效；[theme] 修改后刷新页面即生效（无需重启）
+
+[site]
+# 详情页「源」链接的域名（默认 https://javdb.com；改成 https://javdb585.com 即指向 585 镜像）
+target_base = "https://javdb.com"
+
+[theme]
+# 主题预设：preset = "dark"（JavDB 风格深色）、"pornhub"（深色底、蓝色系换 Pornhub 橙）、"pornhub_light"（JavDB 浅色底、蓝色系换 Pornhub 橙）
+# 一键回退默认浅色主题：preset = "default" 或删掉本行
+# preset = "dark"
+# preset = "pornhub"
+# preset = "pornhub_light"
+# 预设之上仍可用下面任意键单独覆盖；删掉/注释某行即用预设/默认值；非法值会被忽略并回退
+# 颜色支持 #rgb / #rrggbb / #rrggbbaa、rgb()/rgba()/hsl()/hsla() 或颜色名
+bg = "#eeeeeb"            # 页面背景
+card = "#ffffff"          # 卡片/面板/输入框背景
+text = "#4a4a4a"          # 正文文字
+text_strong = "#363636"   # 标题/强调文字
+muted = "#7a7a7a"         # 次要文字
+line = "#dbdbdb"          # 边框/分割线
+line_soft = "#ededed"     # 浅分割线
+primary = "#3273dc"       # 主色（影片标题、选中 Tab、搜索栏、Logo）
+primary_dark = "#1c64c9"  # 主色深色（hover）
+info = "#3e8ed0"          # 按钮/标签蓝
+info_dark = "#3488ce"     # 按钮/标签蓝深色（hover）
+nav = "#0a0a0a"           # 顶部导航背景
+nav_text = "#ffffff"      # 导航文字
+footer = "#363636"        # 页脚背景
+green = "#48c78e"         # 成功/绿色
+danger = "#f14668"        # 危险/红色
+danger_dark = "#cc0f35"   # 危险/红色深色
+warning = "#ffe08a"       # 警告/黄色
+link = "#485fc7"          # 链接紫蓝色（正文链接、分页当前页）
+pink = "#e64980"          # 粉色
+orange = "#f08c00"        # 橙色
+red = "#e03131"           # 红色
+card_2 = "#f5f5f5"        # 次级表面（输入框/hover/弹窗内块）
+tag_bg = "#e2e2e2"        # 标签背景（筛选面板等未选中 .tag 的底色）
+on_primary = "#ffffff"    # 饱和色底上的文字（Logo/主按钮/选中 Tab/标签/状态按钮；Pornhub 深色预设为黑字）
+hover = "#363636"         # 链接/标题悬停色
+radius = "0px"            # 全局圆角（px/rem/em/%）；卡片/弹窗/输入框/按钮/标签均跟随，小控件按 0.67 倍派生
+shadow = "none"           # 卡片/面板/列表项阴影；默认浅色仿 JavDB 无阴影
+scrim = "rgba(8, 9, 12, .55)"  # 弹窗/遮罩层背景
+
+[giscus]
+# 详情页评论区（giscus，评论存在 GitHub Discussions）：默认打开，不写这段也能用。
+# 内置默认指向本项目的讨论仓库（guyueyingmu/avbookcomment）：
+#   repo = "guyueyingmu/avbookcomment"
+#   repo_id = "MDEwOlJlcG9zaXRvcnkzNjAxNjgyNDg="
+#   category = "General"
+#   category_id = "DIC_kwDOFXe7OM4DOaz8"
+# 想换成自己的仓库：取消注释并填入 https://giscus.app/ 给出的值；写了哪几项覆盖哪几项，没写的继续用默认值。
+# 想彻底关掉评论区（详情页不渲染评论区、不加载任何外部脚本）：enabled = false
+enabled = true
+repo = "guyueyingmu/avbookcomment"
+repo_id = "MDEwOlJlcG9zaXRvcnkzNjAxNjgyNDg="
+category = "General"
+category_id = "DIC_kwDOFXe7OM4DOaz8"
+# theme = "light"        # 不写则跟随站点主题（深色主题 → dark，浅色主题 → light）；也可显式指定
+lang = "zh-CN"           # 默认 zh-CN
+mapping = "specific"     # 默认 specific；每部影片按 term（movie:<影片 id>）区分讨论

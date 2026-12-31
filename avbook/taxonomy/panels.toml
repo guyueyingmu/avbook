@@ -1,0 +1,4038 @@
+[type."0"]
+name = "有碼"
+path = "/tags"
+[[type."0".categories]]
+cid = 10
+param = "c10"
+label = "基本"
+kind = "basic"
+[[type."0".categories.items]]
+value = "6"
+label = "可播放"
+filter = "playable"
+[[type."0".categories.items]]
+value = "7"
+label = "中字可播放"
+filter = "cnsub_playable"
+[[type."0".categories.items]]
+value = "8"
+label = "LTX破解可播放"
+filter = "ltx_playable"
+[[type."0".categories.items]]
+value = "1"
+label = "含磁鏈"
+filter = "magnets"
+[[type."0".categories.items]]
+value = "2"
+label = "含字幕"
+filter = "cnsub"
+[[type."0".categories.items]]
+value = "4"
+label = "單體影片"
+filter = "single"
+[[type."0".categories.items]]
+value = "3"
+label = "含預覽圖"
+filter = "preview_images"
+[[type."0".categories.items]]
+value = "5"
+label = "含預覽視頻"
+filter = "preview_video"
+
+[[type."0".categories]]
+cid = 11
+param = "c11"
+label = "年份"
+kind = "year"
+[[type."0".categories.items]]
+value = "2026"
+label = "2026"
+[[type."0".categories.items]]
+value = "2025"
+label = "2025"
+[[type."0".categories.items]]
+value = "2024"
+label = "2024"
+[[type."0".categories.items]]
+value = "2023"
+label = "2023"
+[[type."0".categories.items]]
+value = "2022"
+label = "2022"
+[[type."0".categories.items]]
+value = "2021"
+label = "2021"
+[[type."0".categories.items]]
+value = "2020"
+label = "2020"
+[[type."0".categories.items]]
+value = "2019"
+label = "2019"
+[[type."0".categories.items]]
+value = "2018"
+label = "2018"
+[[type."0".categories.items]]
+value = "2017"
+label = "2017"
+[[type."0".categories.items]]
+value = "2016"
+label = "2016"
+[[type."0".categories.items]]
+value = "2015"
+label = "2015"
+[[type."0".categories.items]]
+value = "2014"
+label = "2014"
+[[type."0".categories.items]]
+value = "2013"
+label = "2013"
+[[type."0".categories.items]]
+value = "2012"
+label = "2012"
+[[type."0".categories.items]]
+value = "2011"
+label = "2011"
+[[type."0".categories.items]]
+value = "2010"
+label = "2010"
+[[type."0".categories.items]]
+value = "2009"
+label = "2009"
+[[type."0".categories.items]]
+value = "2008"
+label = "2008"
+[[type."0".categories.items]]
+value = "2007"
+label = "2007"
+[[type."0".categories.items]]
+value = "2006"
+label = "2006"
+[[type."0".categories.items]]
+value = "2005"
+label = "2005"
+[[type."0".categories.items]]
+value = "2004"
+label = "2004"
+[[type."0".categories.items]]
+value = "2003"
+label = "2003"
+[[type."0".categories.items]]
+value = "2002"
+label = "2002"
+[[type."0".categories.items]]
+value = "2001"
+label = "2001"
+
+[[type."0".categories]]
+cid = 1
+param = "c1"
+label = "主題"
+kind = "tag"
+[[type."0".categories.items]]
+value = "23"
+label = "淫亂真實"
+tag = "淫乱真实"
+[[type."0".categories.items]]
+value = "51"
+label = "出軌"
+tag = "出轨"
+[[type."0".categories.items]]
+value = "52"
+label = "強姦"
+tag = "强奸"
+[[type."0".categories.items]]
+value = "54"
+label = "亂倫"
+tag = "乱伦"
+[[type."0".categories.items]]
+value = "56"
+label = "溫泉"
+tag = "温泉"
+[[type."0".categories.items]]
+value = "64"
+label = "女同性戀"
+tag = "女同性恋"
+[[type."0".categories.items]]
+value = "86"
+label = "企畫"
+tag = "企画"
+[[type."0".categories.items]]
+value = "107"
+label = "戀腿癖"
+tag = "恋腿癖"
+[[type."0".categories.items]]
+value = "112"
+label = "獵豔"
+tag = "猎艳"
+[[type."0".categories.items]]
+value = "145"
+label = "偷窺"
+tag = "偷窥"
+[[type."0".categories.items]]
+value = "165"
+label = "洗澡"
+tag = "洗澡"
+[[type."0".categories.items]]
+value = "2"
+label = "其他戀物癖"
+tag = "其他恋物癖"
+[[type."0".categories.items]]
+value = "7"
+label = "處女"
+tag = "处女"
+[[type."0".categories.items]]
+value = "13"
+label = "性愛"
+tag = "性爱"
+[[type."0".categories.items]]
+value = "33"
+label = "學校作品"
+tag = "学校作品"
+[[type."0".categories.items]]
+value = "34"
+label = "妄想"
+tag = "妄想"
+[[type."0".categories.items]]
+value = "63"
+label = "M男"
+tag = "M男"
+[[type."0".categories.items]]
+value = "75"
+label = "跳舞"
+tag = "跳舞"
+[[type."0".categories.items]]
+value = "103"
+label = "戀物癖"
+tag = "恋物癖"
+[[type."0".categories.items]]
+value = "109"
+label = "戀乳癖"
+tag = "恋乳癖"
+[[type."0".categories.items]]
+value = "111"
+label = "惡作劇"
+tag = "恶作剧"
+[[type."0".categories.items]]
+value = "128"
+label = "運動"
+tag = "运动"
+[[type."0".categories.items]]
+value = "130"
+label = "倒追"
+tag = "倒追"
+[[type."0".categories.items]]
+value = "132"
+label = "女同接吻"
+tag = "女同接吻"
+[[type."0".categories.items]]
+value = "135"
+label = "美容院"
+tag = "美容院"
+[[type."0".categories.items]]
+value = "149"
+label = "奴隸"
+tag = "奴隶"
+[[type."0".categories.items]]
+value = "157"
+label = "白天出軌"
+tag = "白天出轨"
+[[type."0".categories.items]]
+value = "160"
+label = "流汗"
+tag = "流汗"
+[[type."0".categories.items]]
+value = "162"
+label = "性騷擾"
+tag = "性骚扰"
+[[type."0".categories.items]]
+value = "173"
+label = "情侶"
+tag = "情侣"
+[[type."0".categories.items]]
+value = "184"
+label = "爛醉如泥的"
+tag = "烂醉如泥的"
+[[type."0".categories.items]]
+value = "185"
+label = "魔鬼系"
+tag = "魔鬼系"
+[[type."0".categories.items]]
+value = "187"
+label = "處男"
+tag = "处男"
+[[type."0".categories.items]]
+value = "196"
+label = "殘忍畫面"
+tag = "残忍画面"
+[[type."0".categories.items]]
+value = "200"
+label = "性感的"
+tag = "性感的"
+[[type."0".categories.items]]
+value = "206"
+label = "曬黑"
+tag = "晒黑"
+[[type."0".categories.items]]
+value = "211"
+label = "雙性人"
+tag = "双性人"
+[[type."0".categories.items]]
+value = "218"
+label = "全裸"
+tag = "全裸"
+[[type."0".categories.items]]
+value = "221"
+label = "正太控"
+tag = "正太控"
+[[type."0".categories.items]]
+value = "234"
+label = "觸手"
+tag = "触手"
+[[type."0".categories.items]]
+value = "243"
+label = "正常"
+tag = "正常"
+[[type."0".categories.items]]
+value = "244"
+label = "奇異的"
+tag = "奇异的"
+[[type."0".categories.items]]
+value = "249"
+label = "蠻橫嬌羞"
+tag = "蛮横娇羞"
+[[type."0".categories.items]]
+value = "258"
+label = "性轉換·女體化"
+tag = "性转换・女体化"
+[[type."0".categories.items]]
+value = "277"
+label = "男同性戀"
+tag = "男同性恋"
+[[type."0".categories.items]]
+value = "291"
+label = "韓國"
+tag = "韩国"
+[[type."0".categories.items]]
+value = "300"
+label = "形象俱樂部"
+tag = "形象俱乐部"
+[[type."0".categories.items]]
+value = "305"
+label = "友誼"
+tag = "友谊"
+[[type."0".categories.items]]
+value = "316"
+label = "亞洲"
+tag = "亚洲"
+[[type."0".categories.items]]
+value = "318"
+label = "暗黑系"
+tag = "暗黑系"
+[[type."0".categories.items]]
+value = "323"
+label = "天賦"
+tag = "天赋"
+[[type."0".categories.items]]
+value = "343"
+label = "被外國人幹"
+tag = "被外国人干"
+[[type."0".categories.items]]
+value = "344"
+label = "刺青紋身"
+tag = "刺青纹身"
+[[type."0".categories.items]]
+value = "349"
+label = "黑白配"
+tag = "黑白配"
+[[type."0".categories.items]]
+value = "360"
+label = "絕頂高潮"
+tag = "绝顶高潮"
+[[type."0".categories.items]]
+value = "362"
+label = "純欲"
+tag = "纯欲"
+
+[[type."0".categories]]
+cid = 2
+param = "c2"
+label = "角色"
+kind = "tag"
+[[type."0".categories.items]]
+value = "1"
+label = "高中女生"
+tag = "高中女生"
+[[type."0".categories.items]]
+value = "5"
+label = "美少女"
+tag = "美少女"
+[[type."0".categories.items]]
+value = "20"
+label = "已婚婦女"
+tag = "已婚妇女"
+[[type."0".categories.items]]
+value = "27"
+label = "藝人"
+tag = "艺人"
+[[type."0".categories.items]]
+value = "44"
+label = "姐姐"
+tag = "姐姐"
+[[type."0".categories.items]]
+value = "47"
+label = "各種職業"
+tag = "各种职业"
+[[type."0".categories.items]]
+value = "48"
+label = "蕩婦"
+tag = "荡妇"
+[[type."0".categories.items]]
+value = "55"
+label = "母親"
+tag = "母亲"
+[[type."0".categories.items]]
+value = "67"
+label = "辣妹"
+tag = "辣妹"
+[[type."0".categories.items]]
+value = "70"
+label = "妓女"
+tag = "妓女"
+[[type."0".categories.items]]
+value = "101"
+label = "新娘，年輕妻子"
+tag = "新娘、年轻妻子"
+[[type."0".categories.items]]
+value = "158"
+label = "女教師"
+tag = "女教师"
+[[type."0".categories.items]]
+value = "6"
+label = "白人"
+tag = "白人"
+[[type."0".categories.items]]
+value = "16"
+label = "婆婆"
+tag = "婆婆"
+[[type."0".categories.items]]
+value = "30"
+label = "女大學生"
+tag = "女大学生"
+[[type."0".categories.items]]
+value = "32"
+label = "偶像"
+tag = "偶像"
+[[type."0".categories.items]]
+value = "82"
+label = "明星臉"
+tag = "明星脸"
+[[type."0".categories.items]]
+value = "105"
+label = "大小姐"
+tag = "大小姐"
+[[type."0".categories.items]]
+value = "108"
+label = "秘書"
+tag = "秘书"
+[[type."0".categories.items]]
+value = "115"
+label = "護士"
+tag = "护士"
+[[type."0".categories.items]]
+value = "118"
+label = "角色扮演者"
+tag = "角色扮演者"
+[[type."0".categories.items]]
+value = "133"
+label = "賽車女郎"
+tag = "赛车女郎"
+[[type."0".categories.items]]
+value = "136"
+label = "家教"
+tag = "家教"
+[[type."0".categories.items]]
+value = "137"
+label = "黑人演員"
+tag = "黑人演员"
+[[type."0".categories.items]]
+value = "139"
+label = "妹妹"
+tag = "妹妹"
+[[type."0".categories.items]]
+value = "140"
+label = "寡婦"
+tag = "寡妇"
+[[type."0".categories.items]]
+value = "142"
+label = "女醫生"
+tag = "女医生"
+[[type."0".categories.items]]
+value = "144"
+label = "老闆娘，女主人"
+tag = "老板娘、女主人"
+[[type."0".categories.items]]
+value = "153"
+label = "女主播"
+tag = "女主播"
+[[type."0".categories.items]]
+value = "163"
+label = "其他學生"
+tag = "其他学生"
+[[type."0".categories.items]]
+value = "169"
+label = "模特兒"
+tag = "模特儿"
+[[type."0".categories.items]]
+value = "172"
+label = "格鬥家"
+tag = "格斗家"
+[[type."0".categories.items]]
+value = "188"
+label = "展場女孩"
+tag = "展场女孩"
+[[type."0".categories.items]]
+value = "190"
+label = "禮儀小姐"
+tag = "礼仪小姐"
+[[type."0".categories.items]]
+value = "201"
+label = "女檢察官"
+tag = "女检察官"
+[[type."0".categories.items]]
+value = "204"
+label = "講師"
+tag = "讲师"
+[[type."0".categories.items]]
+value = "224"
+label = "服務生"
+tag = "服务生"
+[[type."0".categories.items]]
+value = "233"
+label = "伴侶"
+tag = "伴侣"
+[[type."0".categories.items]]
+value = "237"
+label = "車掌小姐"
+tag = "车掌小姐"
+[[type."0".categories.items]]
+value = "245"
+label = "女兒"
+tag = "女儿"
+[[type."0".categories.items]]
+value = "246"
+label = "年輕女孩"
+tag = "年轻女孩"
+[[type."0".categories.items]]
+value = "264"
+label = "公主"
+tag = "公主"
+[[type."0".categories.items]]
+value = "265"
+label = "童年朋友"
+tag = "童年朋友"
+[[type."0".categories.items]]
+value = "274"
+label = "飛特族"
+tag = "飞特族"
+[[type."0".categories.items]]
+value = "282"
+label = "亞洲女演員"
+tag = "亚洲女演员"
+[[type."0".categories.items]]
+value = "341"
+label = "痴漢"
+tag = "痴汉"
+[[type."0".categories.items]]
+value = "366"
+label = "老年男性"
+tag = "老年男性"
+[[type."0".categories.items]]
+value = "377"
+label = "媽媽的朋友"
+tag = "妈妈的朋友"
+[[type."0".categories.items]]
+value = "383"
+label = "養女"
+tag = "养女"
+
+[[type."0".categories]]
+cid = 3
+param = "c3"
+label = "服裝"
+kind = "tag"
+[[type."0".categories.items]]
+value = "3"
+label = "眼鏡"
+tag = "眼镜"
+[[type."0".categories.items]]
+value = "43"
+label = "角色扮演"
+tag = "角色扮演"
+[[type."0".categories.items]]
+value = "49"
+label = "內衣"
+tag = "内衣"
+[[type."0".categories.items]]
+value = "58"
+label = "制服"
+tag = "制服"
+[[type."0".categories.items]]
+value = "78"
+label = "水手服"
+tag = "水手服"
+[[type."0".categories.items]]
+value = "84"
+label = "泳裝"
+tag = "泳装"
+[[type."0".categories.items]]
+value = "95"
+label = "和服，喪服"
+tag = "和服、丧服"
+[[type."0".categories.items]]
+value = "106"
+label = "連褲襪"
+tag = "连裤袜"
+[[type."0".categories.items]]
+value = "113"
+label = "女傭"
+tag = "女佣"
+[[type."0".categories.items]]
+value = "127"
+label = "運動短褲"
+tag = "运动短裤"
+[[type."0".categories.items]]
+value = "151"
+label = "女戰士"
+tag = "女战士"
+[[type."0".categories.items]]
+value = "154"
+label = "校服"
+tag = "校服"
+[[type."0".categories.items]]
+value = "4"
+label = "制服外套"
+tag = "制服外套"
+[[type."0".categories.items]]
+value = "89"
+label = "裸體圍裙"
+tag = "裸体围裙"
+[[type."0".categories.items]]
+value = "96"
+label = "女忍者"
+tag = "女忍者"
+[[type."0".categories.items]]
+value = "99"
+label = "身體意識"
+tag = "身体意识"
+[[type."0".categories.items]]
+value = "114"
+label = "OL"
+tag = "OL"
+[[type."0".categories.items]]
+value = "116"
+label = "貓耳女"
+tag = "猫耳女"
+[[type."0".categories.items]]
+value = "125"
+label = "短裙"
+tag = "短裙"
+[[type."0".categories.items]]
+value = "126"
+label = "學校泳裝"
+tag = "学校泳装"
+[[type."0".categories.items]]
+value = "129"
+label = "迷你裙"
+tag = "迷你裙"
+[[type."0".categories.items]]
+value = "143"
+label = "浴衣"
+tag = "浴衣"
+[[type."0".categories.items]]
+value = "156"
+label = "猥褻穿著"
+tag = "猥亵穿着"
+[[type."0".categories.items]]
+value = "177"
+label = "緊身衣"
+tag = "紧身衣"
+[[type."0".categories.items]]
+value = "181"
+label = "娃娃"
+tag = "娃娃"
+[[type."0".categories.items]]
+value = "182"
+label = "蘿莉角色扮演"
+tag = "萝莉角色扮演"
+[[type."0".categories.items]]
+value = "192"
+label = "女裝人妖"
+tag = "女装人妖"
+[[type."0".categories.items]]
+value = "198"
+label = "絲襪、過膝襪"
+tag = "丝袜、过膝袜"
+[[type."0".categories.items]]
+value = "199"
+label = "泡泡襪"
+tag = "泡泡袜"
+[[type."0".categories.items]]
+value = "203"
+label = "空中小姐"
+tag = "空中小姐"
+[[type."0".categories.items]]
+value = "207"
+label = "旗袍"
+tag = "旗袍"
+[[type."0".categories.items]]
+value = "216"
+label = "兔女郎"
+tag = "兔女郎"
+[[type."0".categories.items]]
+value = "223"
+label = "女祭司"
+tag = "女祭司"
+[[type."0".categories.items]]
+value = "230"
+label = "動畫人物"
+tag = "动画人物"
+[[type."0".categories.items]]
+value = "248"
+label = "迷你裙警察"
+tag = "迷你裙警察"
+[[type."0".categories.items]]
+value = "270"
+label = "修女"
+tag = "修女"
+[[type."0".categories.items]]
+value = "297"
+label = "COSPLAY服飾"
+tag = "COSPLAY服饰"
+[[type."0".categories.items]]
+value = "352"
+label = "高跟鞋"
+tag = "高跟鞋"
+[[type."0".categories.items]]
+value = "358"
+label = "靴子"
+tag = "靴子"
+
+[[type."0".categories]]
+cid = 4
+param = "c4"
+label = "體型"
+kind = "tag"
+[[type."0".categories.items]]
+value = "15"
+label = "熟女"
+tag = "熟女"
+[[type."0".categories.items]]
+value = "17"
+label = "巨乳"
+tag = "巨乳"
+[[type."0".categories.items]]
+value = "19"
+label = "蘿莉塔"
+tag = "萝莉塔"
+[[type."0".categories.items]]
+value = "22"
+label = "無毛"
+tag = "无毛"
+[[type."0".categories.items]]
+value = "57"
+label = "美臀"
+tag = "美臀"
+[[type."0".categories.items]]
+value = "65"
+label = "苗條"
+tag = "苗条"
+[[type."0".categories.items]]
+value = "91"
+label = "美乳"
+tag = "美乳"
+[[type."0".categories.items]]
+value = "98"
+label = "巨大陰莖"
+tag = "巨大阴茎"
+[[type."0".categories.items]]
+value = "104"
+label = "胖女人"
+tag = "胖女人"
+[[type."0".categories.items]]
+value = "146"
+label = "平胸"
+tag = "平胸"
+[[type."0".categories.items]]
+value = "338"
+label = "素人"
+tag = "素人"
+[[type."0".categories.items]]
+value = "62"
+label = "高挑"
+tag = "高挑"
+[[type."0".categories.items]]
+value = "92"
+label = "孕婦"
+tag = "孕妇"
+[[type."0".categories.items]]
+value = "131"
+label = "大屁股"
+tag = "大屁股"
+[[type."0".categories.items]]
+value = "134"
+label = "瘦小身型"
+tag = "瘦小身型"
+[[type."0".categories.items]]
+value = "147"
+label = "變性者"
+tag = "变性者"
+[[type."0".categories.items]]
+value = "166"
+label = "肌肉"
+tag = "肌肉"
+[[type."0".categories.items]]
+value = "217"
+label = "超乳"
+tag = "超乳"
+[[type."0".categories.items]]
+value = "339"
+label = "美腳"
+tag = "美脚"
+[[type."0".categories.items]]
+value = "388"
+label = "多毛"
+tag = "多毛"
+
+[[type."0".categories]]
+cid = 5
+param = "c5"
+label = "行爲"
+kind = "tag"
+[[type."0".categories.items]]
+value = "14"
+label = "乳交"
+tag = "乳交"
+[[type."0".categories.items]]
+value = "18"
+label = "中出"
+tag = "中出"
+[[type."0".categories.items]]
+value = "24"
+label = "多P"
+tag = "多P"
+[[type."0".categories.items]]
+value = "25"
+label = "69"
+tag = "69"
+[[type."0".categories.items]]
+value = "36"
+label = "淫語"
+tag = "淫语"
+[[type."0".categories.items]]
+value = "37"
+label = "女上位"
+tag = "女上位"
+[[type."0".categories.items]]
+value = "38"
+label = "自慰"
+tag = "自慰"
+[[type."0".categories.items]]
+value = "46"
+label = "顏射"
+tag = "颜射"
+[[type."0".categories.items]]
+value = "68"
+label = "潮吹"
+tag = "潮吹"
+[[type."0".categories.items]]
+value = "72"
+label = "口交"
+tag = "口交"
+[[type."0".categories.items]]
+value = "73"
+label = "舔陰"
+tag = "舔阴"
+[[type."0".categories.items]]
+value = "74"
+label = "肛門・肛交"
+tag = "肛门・肛交"
+[[type."0".categories.items]]
+value = "77"
+label = "手指插入"
+tag = "手指插入"
+[[type."0".categories.items]]
+value = "102"
+label = "手淫"
+tag = "手淫"
+[[type."0".categories.items]]
+value = "123"
+label = "深喉"
+tag = "深喉"
+[[type."0".categories.items]]
+value = "42"
+label = "放尿"
+tag = "放尿"
+[[type."0".categories.items]]
+value = "61"
+label = "足交"
+tag = "足交"
+[[type."0".categories.items]]
+value = "69"
+label = "按摩"
+tag = "按摩"
+[[type."0".categories.items]]
+value = "81"
+label = "吞精"
+tag = "吞精"
+[[type."0".categories.items]]
+value = "100"
+label = "母乳"
+tag = "母乳"
+[[type."0".categories.items]]
+value = "110"
+label = "濫交"
+tag = "滥交"
+[[type."0".categories.items]]
+value = "124"
+label = "接吻"
+tag = "接吻"
+[[type."0".categories.items]]
+value = "141"
+label = "拳交"
+tag = "拳交"
+[[type."0".categories.items]]
+value = "195"
+label = "飲尿"
+tag = "饮尿"
+[[type."0".categories.items]]
+value = "197"
+label = "騎乗位"
+tag = "骑乘位"
+[[type."0".categories.items]]
+value = "202"
+label = "排便"
+tag = "排便"
+[[type."0".categories.items]]
+value = "209"
+label = "食糞"
+tag = "食粪"
+[[type."0".categories.items]]
+value = "340"
+label = "剃毛"
+tag = "剃毛"
+[[type."0".categories.items]]
+value = "342"
+label = "二穴同入"
+tag = "二穴同入"
+[[type."0".categories.items]]
+value = "354"
+label = "兩女一男"
+tag = "两女一男"
+[[type."0".categories.items]]
+value = "355"
+label = "兩男兩女"
+tag = "两男两女"
+[[type."0".categories.items]]
+value = "356"
+label = "兩男一女"
+tag = "两男一女"
+[[type."0".categories.items]]
+value = "368"
+label = "打屁股"
+tag = "打屁股"
+[[type."0".categories.items]]
+value = "373"
+label = "約會"
+tag = "约会"
+[[type."0".categories.items]]
+value = "374"
+label = "不穿內褲"
+tag = "不穿内裤"
+[[type."0".categories.items]]
+value = "375"
+label = "不穿胸罩"
+tag = "不穿胸罩"
+[[type."0".categories.items]]
+value = "376"
+label = "後入"
+tag = "后入"
+[[type."0".categories.items]]
+value = "378"
+label = "瑜伽·健身"
+tag = "瑜伽·健身"
+[[type."0".categories.items]]
+value = "379"
+label = "白眼失神"
+tag = "白眼失神"
+[[type."0".categories.items]]
+value = "385"
+label = "搔癢"
+tag = "搔痒"
+
+[[type."0".categories]]
+cid = 6
+param = "c6"
+label = "玩法"
+kind = "tag"
+[[type."0".categories.items]]
+value = "21"
+label = "凌辱"
+tag = "凌辱"
+[[type."0".categories.items]]
+value = "29"
+label = "捆綁"
+tag = "捆绑"
+[[type."0".categories.items]]
+value = "31"
+label = "緊縛"
+tag = "紧缚"
+[[type."0".categories.items]]
+value = "41"
+label = "輪姦"
+tag = "轮奸"
+[[type."0".categories.items]]
+value = "50"
+label = "玩具"
+tag = "玩具"
+[[type."0".categories.items]]
+value = "60"
+label = "SM"
+tag = "SM"
+[[type."0".categories.items]]
+value = "66"
+label = "戶外"
+tag = "户外"
+[[type."0".categories.items]]
+value = "71"
+label = "乳液"
+tag = "乳液"
+[[type."0".categories.items]]
+value = "79"
+label = "羞恥"
+tag = "羞耻"
+[[type."0".categories.items]]
+value = "90"
+label = "女優按摩棒"
+tag = "女优按摩棒"
+[[type."0".categories.items]]
+value = "93"
+label = "拘束"
+tag = "拘束"
+[[type."0".categories.items]]
+value = "94"
+label = "調教"
+tag = "调教"
+[[type."0".categories.items]]
+value = "170"
+label = "立即口交"
+tag = "立即口交"
+[[type."0".categories.items]]
+value = "39"
+label = "跳蛋"
+tag = "跳蛋"
+[[type."0".categories.items]]
+value = "53"
+label = "監禁"
+tag = "监禁"
+[[type."0".categories.items]]
+value = "76"
+label = "按摩棒"
+tag = "按摩棒"
+[[type."0".categories.items]]
+value = "120"
+label = "插入異物"
+tag = "插入异物"
+[[type."0".categories.items]]
+value = "138"
+label = "灌腸"
+tag = "灌肠"
+[[type."0".categories.items]]
+value = "155"
+label = "藥物"
+tag = "药物"
+[[type."0".categories.items]]
+value = "159"
+label = "露出"
+tag = "露出"
+[[type."0".categories.items]]
+value = "171"
+label = "汽車性愛"
+tag = "汽车性爱"
+[[type."0".categories.items]]
+value = "176"
+label = "催眠"
+tag = "催眠"
+[[type."0".categories.items]]
+value = "179"
+label = "鴨嘴"
+tag = "鸭嘴"
+[[type."0".categories.items]]
+value = "180"
+label = "糞便"
+tag = "粪便"
+[[type."0".categories.items]]
+value = "225"
+label = "脫衣"
+tag = "脱衣"
+[[type."0".categories.items]]
+value = "232"
+label = "子宮頸"
+tag = "子宫颈"
+[[type."0".categories.items]]
+value = "315"
+label = "導尿"
+tag = "导尿"
+[[type."0".categories.items]]
+value = "346"
+label = "蒙面・面罩"
+tag = "蒙面・面罩"
+[[type."0".categories.items]]
+value = "350"
+label = "唾液敷面"
+tag = "唾液敷面"
+[[type."0".categories.items]]
+value = "353"
+label = "乳釘、穿孔、乳環"
+tag = "乳钉、穿孔、乳环"
+[[type."0".categories.items]]
+value = "357"
+label = "口球"
+tag = "口球"
+[[type."0".categories.items]]
+value = "369"
+label = "夫妻交換"
+tag = "夫妻交换"
+[[type."0".categories.items]]
+value = "372"
+label = "假陽具"
+tag = "假阳具"
+[[type."0".categories.items]]
+value = "380"
+label = "鼻鉤"
+tag = "鼻钩"
+[[type."0".categories.items]]
+value = "389"
+label = "站立後入"
+tag = "站立后入"
+
+[[type."0".categories]]
+cid = 7
+param = "c7"
+label = "類別"
+kind = "tag"
+[[type."0".categories.items]]
+value = "28"
+label = "單體作品"
+tag = "单体作品"
+[[type."0".categories.items]]
+value = "80"
+label = "首次亮相"
+tag = "首次亮相"
+[[type."0".categories.items]]
+value = "164"
+label = "故事集"
+tag = "故事集"
+[[type."0".categories.items]]
+value = "175"
+label = "經典"
+tag = "经典"
+[[type."0".categories.items]]
+value = "178"
+label = "戀愛"
+tag = "恋爱"
+[[type."0".categories.items]]
+value = "212"
+label = "VR"
+tag = "VR"
+[[type."0".categories.items]]
+value = "213"
+label = "感謝祭"
+tag = "感谢祭"
+[[type."0".categories.items]]
+value = "236"
+label = "給女性觀眾"
+tag = "给女性观众"
+[[type."0".categories.items]]
+value = "345"
+label = "無碼流出"
+tag = "无码流出"
+[[type."0".categories.items]]
+value = "347"
+label = "4K"
+tag = "4K"
+[[type."0".categories.items]]
+value = "348"
+label = "無碼破解"
+tag = "无码破解"
+[[type."0".categories.items]]
+value = "390"
+label = "LTX破解"
+tag = "LTX破解"
+[[type."0".categories.items]]
+value = "8"
+label = "精選綜合"
+tag = "精选综合"
+[[type."0".categories.items]]
+value = "9"
+label = "國外進口"
+tag = "国外进口"
+[[type."0".categories.items]]
+value = "10"
+label = "4小時以上作品"
+tag = "4小时以上作品"
+[[type."0".categories.items]]
+value = "11"
+label = "戲劇"
+tag = "戏剧"
+[[type."0".categories.items]]
+value = "12"
+label = "成人電影"
+tag = "成人电影"
+[[type."0".categories.items]]
+value = "26"
+label = "介紹影片"
+tag = "介绍影片"
+[[type."0".categories.items]]
+value = "45"
+label = "第一人稱攝影"
+tag = "第一人称摄影"
+[[type."0".categories.items]]
+value = "83"
+label = "薄馬賽克"
+tag = "薄马赛克"
+[[type."0".categories.items]]
+value = "85"
+label = "數位馬賽克"
+tag = "数位马赛克"
+[[type."0".categories.items]]
+value = "87"
+label = "投稿"
+tag = "投稿"
+[[type."0".categories.items]]
+value = "88"
+label = "業餘"
+tag = "业余"
+[[type."0".categories.items]]
+value = "97"
+label = "紀錄片"
+tag = "纪录片"
+[[type."0".categories.items]]
+value = "117"
+label = "去背影片"
+tag = "去背影片"
+[[type."0".categories.items]]
+value = "121"
+label = "獨立製作"
+tag = "独立制作"
+[[type."0".categories.items]]
+value = "148"
+label = "主觀視角"
+tag = "主观视角"
+[[type."0".categories.items]]
+value = "150"
+label = "戰鬥行動"
+tag = "战斗行动"
+[[type."0".categories.items]]
+value = "152"
+label = "特效"
+tag = "特效"
+[[type."0".categories.items]]
+value = "161"
+label = "16小時以上作品"
+tag = "16小时以上作品"
+[[type."0".categories.items]]
+value = "168"
+label = "局部特寫"
+tag = "局部特写"
+[[type."0".categories.items]]
+value = "189"
+label = "重印版"
+tag = "重印版"
+[[type."0".categories.items]]
+value = "191"
+label = "歷史劇"
+tag = "历史剧"
+[[type."0".categories.items]]
+value = "194"
+label = "寫真偶像"
+tag = "写真偶像"
+[[type."0".categories.items]]
+value = "227"
+label = "3D"
+tag = "3D"
+[[type."0".categories.items]]
+value = "238"
+label = "原作改編"
+tag = "原作改编"
+[[type."0".categories.items]]
+value = "242"
+label = "訪問"
+tag = "访问"
+[[type."0".categories.items]]
+value = "250"
+label = "教學"
+tag = "教学"
+[[type."0".categories.items]]
+value = "253"
+label = "恐怖"
+tag = "恐怖"
+[[type."0".categories.items]]
+value = "254"
+label = "西洋片"
+tag = "西洋片"
+[[type."0".categories.items]]
+value = "266"
+label = "科幻"
+tag = "科幻"
+[[type."0".categories.items]]
+value = "267"
+label = "行動"
+tag = "行动"
+[[type."0".categories.items]]
+value = "271"
+label = "綜合短篇"
+tag = "综合短篇"
+[[type."0".categories.items]]
+value = "273"
+label = "滑稽模仿"
+tag = "滑稽模仿"
+[[type."0".categories.items]]
+value = "280"
+label = "男性"
+tag = "男性"
+[[type."0".categories.items]]
+value = "284"
+label = "冒險"
+tag = "冒险"
+[[type."0".categories.items]]
+value = "285"
+label = "模擬"
+tag = "模拟"
+[[type."0".categories.items]]
+value = "292"
+label = "愛好，文化"
+tag = "爱好、文化"
+[[type."0".categories.items]]
+value = "296"
+label = "懸疑"
+tag = "悬疑"
+[[type."0".categories.items]]
+value = "311"
+label = "R-15"
+tag = "R-15"
+[[type."0".categories.items]]
+value = "312"
+label = "美少女電影"
+tag = "美少女电影"
+[[type."0".categories.items]]
+value = "314"
+label = "感官作品"
+tag = "感官作品"
+[[type."0".categories.items]]
+value = "325"
+label = "觸摸打字"
+tag = "触摸打字"
+[[type."0".categories.items]]
+value = "330"
+label = "素人作品"
+tag = "素人作品"
+[[type."0".categories.items]]
+value = "335"
+label = "HDTV"
+tag = "HDTV"
+[[type."0".categories.items]]
+value = "367"
+label = "心理驚悚"
+tag = "心理惊悚"
+[[type."0".categories.items]]
+value = "381"
+label = "共演"
+tag = "共演"
+
+[[type."0".categories]]
+cid = 9
+param = "c9"
+label = "時長"
+kind = "duration"
+[[type."0".categories.items]]
+value = "lt-45"
+label = "45分鍾以內"
+[[type."0".categories.items]]
+value = "45-90"
+label = "45-90分鍾"
+[[type."0".categories.items]]
+value = "90-120"
+label = "90-120分鍾"
+[[type."0".categories.items]]
+value = "gt-120"
+label = "120分鍾以上"
+
+[type."1"]
+name = "無碼"
+path = "/tags/uncensored"
+[[type."1".categories]]
+cid = 10
+param = "c10"
+label = "基本"
+kind = "basic"
+[[type."1".categories.items]]
+value = "6"
+label = "可播放"
+filter = "playable"
+[[type."1".categories.items]]
+value = "7"
+label = "中字可播放"
+filter = "cnsub_playable"
+[[type."1".categories.items]]
+value = "1"
+label = "含磁鏈"
+filter = "magnets"
+[[type."1".categories.items]]
+value = "2"
+label = "含字幕"
+filter = "cnsub"
+[[type."1".categories.items]]
+value = "4"
+label = "單體影片"
+filter = "single"
+[[type."1".categories.items]]
+value = "3"
+label = "含預覽圖"
+filter = "preview_images"
+
+[[type."1".categories]]
+cid = 11
+param = "c11"
+label = "年份"
+kind = "year"
+[[type."1".categories.items]]
+value = "2026"
+label = "2026"
+[[type."1".categories.items]]
+value = "2025"
+label = "2025"
+[[type."1".categories.items]]
+value = "2024"
+label = "2024"
+[[type."1".categories.items]]
+value = "2023"
+label = "2023"
+[[type."1".categories.items]]
+value = "2022"
+label = "2022"
+[[type."1".categories.items]]
+value = "2021"
+label = "2021"
+[[type."1".categories.items]]
+value = "2020"
+label = "2020"
+[[type."1".categories.items]]
+value = "2019"
+label = "2019"
+[[type."1".categories.items]]
+value = "2018"
+label = "2018"
+[[type."1".categories.items]]
+value = "2017"
+label = "2017"
+[[type."1".categories.items]]
+value = "2016"
+label = "2016"
+[[type."1".categories.items]]
+value = "2015"
+label = "2015"
+[[type."1".categories.items]]
+value = "2014"
+label = "2014"
+[[type."1".categories.items]]
+value = "2013"
+label = "2013"
+[[type."1".categories.items]]
+value = "2012"
+label = "2012"
+[[type."1".categories.items]]
+value = "2011"
+label = "2011"
+[[type."1".categories.items]]
+value = "2010"
+label = "2010"
+[[type."1".categories.items]]
+value = "2009"
+label = "2009"
+[[type."1".categories.items]]
+value = "2008"
+label = "2008"
+[[type."1".categories.items]]
+value = "2007"
+label = "2007"
+
+[[type."1".categories]]
+cid = 2
+param = "c2"
+label = "主題"
+kind = "tag"
+[[type."1".categories.items]]
+value = "6"
+label = "肛交"
+tag = "肛交"
+[[type."1".categories.items]]
+value = "7"
+label = "束縛"
+tag = "束縛"
+[[type."1".categories.items]]
+value = "8"
+label = "顏射"
+tag = "顏射"
+[[type."1".categories.items]]
+value = "9"
+label = "中出"
+tag = "中出"
+[[type."1".categories.items]]
+value = "10"
+label = "二穴同插"
+tag = "二穴同插"
+[[type."1".categories.items]]
+value = "11"
+label = "輪姦"
+tag = "輪姦"
+[[type."1".categories.items]]
+value = "12"
+label = "女同性戀"
+tag = "女同性戀"
+[[type."1".categories.items]]
+value = "13"
+label = "無套內射"
+tag = "無套內射"
+[[type."1".categories.items]]
+value = "14"
+label = "捆綁"
+tag = "捆綁"
+[[type."1".categories.items]]
+value = "15"
+label = "乳液"
+tag = "乳液"
+[[type."1".categories.items]]
+value = "16"
+label = "與外國人玩"
+tag = "與外國人玩"
+[[type."1".categories.items]]
+value = "17"
+label = "立即口交"
+tag = "立即口交"
+[[type."1".categories.items]]
+value = "18"
+label = "1v1性交"
+tag = "1v1性交"
+[[type."1".categories.items]]
+value = "19"
+label = "淫蕩手淫"
+tag = "淫蕩手淫"
+[[type."1".categories.items]]
+value = "20"
+label = "深喉"
+tag = "深喉"
+[[type."1".categories.items]]
+value = "21"
+label = "淋浴沐浴"
+tag = "淋浴沐浴"
+[[type."1".categories.items]]
+value = "22"
+label = "M字開腿"
+tag = "M字開腿"
+[[type."1".categories.items]]
+value = "23"
+label = "淫語"
+tag = "淫語"
+[[type."1".categories.items]]
+value = "24"
+label = "打手槍"
+tag = "打手槍"
+[[type."1".categories.items]]
+value = "25"
+label = "足交"
+tag = "足交"
+[[type."1".categories.items]]
+value = "26"
+label = "泡泡浴"
+tag = "泡泡浴"
+[[type."1".categories.items]]
+value = "27"
+label = "跳舞"
+tag = "跳舞"
+[[type."1".categories.items]]
+value = "28"
+label = "背後插入"
+tag = "背後插入"
+[[type."1".categories.items]]
+value = "29"
+label = "潮吹"
+tag = "潮吹"
+[[type."1".categories.items]]
+value = "30"
+label = "3P"
+tag = "3P"
+[[type."1".categories.items]]
+value = "31"
+label = "迷你裙"
+tag = "迷你裙"
+[[type."1".categories.items]]
+value = "32"
+label = "性奴"
+tag = "性奴"
+[[type."1".categories.items]]
+value = "33"
+label = "首次亮相"
+tag = "首次亮相"
+[[type."1".categories.items]]
+value = "34"
+label = "左右口交"
+tag = "左右口交"
+[[type."1".categories.items]]
+value = "35"
+label = "奧斯曼株式會社"
+tag = "奧斯曼株式會社"
+[[type."1".categories.items]]
+value = "36"
+label = "女體料理"
+tag = "女體料理"
+[[type."1".categories.items]]
+value = "37"
+label = "龜甲捆綁"
+tag = "龜甲捆綁"
+[[type."1".categories.items]]
+value = "39"
+label = "站立性交"
+tag = "站立性交"
+[[type."1".categories.items]]
+value = "40"
+label = "騎乘位"
+tag = "騎乘位"
+[[type."1".categories.items]]
+value = "41"
+label = "背部騎乘位"
+tag = "背部騎乘位"
+[[type."1".categories.items]]
+value = "42"
+label = "車站性交"
+tag = "車站性交"
+[[type."1".categories.items]]
+value = "43"
+label = "乳交"
+tag = "乳交"
+[[type."1".categories.items]]
+value = "44"
+label = "粉紅"
+tag = "粉紅"
+[[type."1".categories.items]]
+value = "45"
+label = "跳"
+tag = "跳"
+[[type."1".categories.items]]
+value = "46"
+label = "口塞"
+tag = "口塞"
+[[type."1".categories.items]]
+value = "48"
+label = "第一人稱視角(POV)"
+tag = "第一人稱視角(POV)"
+[[type."1".categories.items]]
+value = "49"
+label = "口爆/吞精"
+tag = "口爆/吞精"
+[[type."1".categories.items]]
+value = "50"
+label = "浪叫"
+tag = "浪叫"
+[[type."1".categories.items]]
+value = "52"
+label = "戶外"
+tag = "戶外"
+[[type."1".categories.items]]
+value = "53"
+label = "露出"
+tag = "露出"
+[[type."1".categories.items]]
+value = "54"
+label = "公共場所"
+tag = "公共場所"
+[[type."1".categories.items]]
+value = "55"
+label = "出軌"
+tag = "出軌"
+[[type."1".categories.items]]
+value = "56"
+label = "亂倫"
+tag = "亂倫"
+[[type."1".categories.items]]
+value = "57"
+label = "汽車性愛"
+tag = "汽車性愛"
+[[type."1".categories.items]]
+value = "58"
+label = "電車痴漢"
+tag = "電車痴漢"
+[[type."1".categories.items]]
+value = "59"
+label = "南國度假地"
+tag = "南國度假地"
+[[type."1".categories.items]]
+value = "60"
+label = "在他人面前"
+tag = "在他人面前"
+[[type."1".categories.items]]
+value = "63"
+label = "假陽具"
+tag = "假陽具"
+[[type."1".categories.items]]
+value = "64"
+label = "顏面騎乘"
+tag = "顏面騎乘"
+[[type."1".categories.items]]
+value = "65"
+label = "立即騎乘"
+tag = "立即騎乘"
+[[type."1".categories.items]]
+value = "66"
+label = "口交"
+tag = "口交"
+[[type."1".categories.items]]
+value = "67"
+label = "腔鏡"
+tag = "腔鏡"
+[[type."1".categories.items]]
+value = "135"
+label = "69"
+tag = "69"
+[[type."1".categories.items]]
+value = "136"
+label = "濫交"
+tag = "濫交"
+[[type."1".categories.items]]
+value = "137"
+label = "玩具"
+tag = "玩具"
+[[type."1".categories.items]]
+value = "138"
+label = "偷窺"
+tag = "偷窺"
+[[type."1".categories.items]]
+value = "139"
+label = "旅行"
+tag = "旅行"
+[[type."1".categories.items]]
+value = "140"
+label = "按摩"
+tag = "按摩"
+[[type."1".categories.items]]
+value = "141"
+label = "其他"
+tag = "其他"
+[[type."1".categories.items]]
+value = "143"
+label = "口爆"
+tag = "口爆"
+[[type."1".categories.items]]
+value = "146"
+label = "尿失禁"
+tag = "尿失禁"
+[[type."1".categories.items]]
+value = "149"
+label = "戀物癖"
+tag = "戀物癖"
+[[type."1".categories.items]]
+value = "289"
+label = "搭訕"
+tag = "搭訕"
+[[type."1".categories.items]]
+value = "293"
+label = "妊娠"
+tag = "妊娠"
+[[type."1".categories.items]]
+value = "294"
+label = "母乳"
+tag = "母乳"
+[[type."1".categories.items]]
+value = "295"
+label = "舔"
+tag = "舔"
+
+[[type."1".categories]]
+cid = 3
+param = "c3"
+label = "角色"
+kind = "tag"
+[[type."1".categories.items]]
+value = "61"
+label = "M男"
+tag = "M男"
+[[type."1".categories.items]]
+value = "62"
+label = "痴女與M男"
+tag = "痴女與M男"
+[[type."1".categories.items]]
+value = "68"
+label = "巨乳爆乳"
+tag = "巨乳爆乳"
+[[type."1".categories.items]]
+value = "69"
+label = "和服"
+tag = "和服"
+[[type."1".categories.items]]
+value = "70"
+label = "熟女"
+tag = "熟女"
+[[type."1".categories.items]]
+value = "71"
+label = "美少女"
+tag = "美少女"
+[[type."1".categories.items]]
+value = "72"
+label = "美乳"
+tag = "美乳"
+[[type."1".categories.items]]
+value = "73"
+label = "痴女"
+tag = "痴女"
+[[type."1".categories.items]]
+value = "74"
+label = "白虎"
+tag = "白虎"
+[[type."1".categories.items]]
+value = "75"
+label = "美女"
+tag = "美女"
+[[type."1".categories.items]]
+value = "76"
+label = "曬黑"
+tag = "曬黑"
+[[type."1".categories.items]]
+value = "77"
+label = "苗條"
+tag = "苗條"
+[[type."1".categories.items]]
+value = "78"
+label = "貧乳"
+tag = "貧乳"
+[[type."1".categories.items]]
+value = "79"
+label = "太太"
+tag = "太太"
+[[type."1".categories.items]]
+value = "80"
+label = "捲髮"
+tag = "捲髮"
+[[type."1".categories.items]]
+value = "81"
+label = "美腳"
+tag = "美腳"
+[[type."1".categories.items]]
+value = "82"
+label = "漂亮屁股"
+tag = "漂亮屁股"
+[[type."1".categories.items]]
+value = "83"
+label = "眼鏡娘"
+tag = "眼鏡娘"
+[[type."1".categories.items]]
+value = "84"
+label = "美穴"
+tag = "美穴"
+[[type."1".categories.items]]
+value = "85"
+label = "淫亂S女"
+tag = "淫亂S女"
+[[type."1".categories.items]]
+value = "86"
+label = "M女"
+tag = "M女"
+[[type."1".categories.items]]
+value = "87"
+label = "人妻"
+tag = "人妻"
+[[type."1".categories.items]]
+value = "88"
+label = "素人"
+tag = "素人"
+[[type."1".categories.items]]
+value = "89"
+label = "辣妹"
+tag = "辣妹"
+[[type."1".categories.items]]
+value = "90"
+label = "精緻身材"
+tag = "精緻身材"
+[[type."1".categories.items]]
+value = "91"
+label = "混血美女"
+tag = "混血美女"
+[[type."1".categories.items]]
+value = "92"
+label = "高挑身材"
+tag = "高挑身材"
+[[type."1".categories.items]]
+value = "93"
+label = "短髮"
+tag = "短髮"
+[[type."1".categories.items]]
+value = "94"
+label = "變性人"
+tag = "變性人"
+[[type."1".categories.items]]
+value = "95"
+label = "肉肉女"
+tag = "肉肉女"
+[[type."1".categories.items]]
+value = "147"
+label = "女學生"
+tag = "女學生"
+[[type."1".categories.items]]
+value = "148"
+label = "姐姐"
+tag = "姐姐"
+[[type."1".categories.items]]
+value = "150"
+label = "女大學生"
+tag = "女大學生"
+[[type."1".categories.items]]
+value = "290"
+label = "單純"
+tag = "單純"
+[[type."1".categories.items]]
+value = "292"
+label = "幼妻"
+tag = "幼妻"
+
+[[type."1".categories]]
+cid = 4
+param = "c4"
+label = "服裝"
+kind = "tag"
+[[type."1".categories.items]]
+value = "96"
+label = "角色扮演"
+tag = "角色扮演"
+[[type."1".categories.items]]
+value = "97"
+label = "製服"
+tag = "製服"
+[[type."1".categories.items]]
+value = "98"
+label = "OL"
+tag = "OL"
+[[type."1".categories.items]]
+value = "99"
+label = "護士"
+tag = "護士"
+[[type."1".categories.items]]
+value = "100"
+label = "女傭"
+tag = "女傭"
+[[type."1".categories.items]]
+value = "101"
+label = "婚紗禮服"
+tag = "婚紗禮服"
+[[type."1".categories.items]]
+value = "102"
+label = "泳裝"
+tag = "泳裝"
+[[type."1".categories.items]]
+value = "103"
+label = "女醫生"
+tag = "女醫生"
+[[type."1".categories.items]]
+value = "104"
+label = "濕透"
+tag = "濕透"
+[[type."1".categories.items]]
+value = "105"
+label = "雪白皮膚"
+tag = "雪白皮膚"
+[[type."1".categories.items]]
+value = "106"
+label = "漁網褲襪"
+tag = "漁網褲襪"
+[[type."1".categories.items]]
+value = "107"
+label = "播音員"
+tag = "播音員"
+[[type."1".categories.items]]
+value = "108"
+label = "蘿莉"
+tag = "蘿莉"
+[[type."1".categories.items]]
+value = "109"
+label = "西方時"
+tag = "西方時"
+[[type."1".categories.items]]
+value = "110"
+label = "女主角"
+tag = "女主角"
+[[type."1".categories.items]]
+value = "111"
+label = "運動裝"
+tag = "運動裝"
+[[type."1".categories.items]]
+value = "112"
+label = "女教師"
+tag = "女教師"
+[[type."1".categories.items]]
+value = "113"
+label = "比基尼"
+tag = "比基尼"
+[[type."1".categories.items]]
+value = "114"
+label = "家庭教師"
+tag = "家庭教師"
+[[type."1".categories.items]]
+value = "115"
+label = "空姐"
+tag = "空姐"
+[[type."1".categories.items]]
+value = "116"
+label = "體育Cosplay"
+tag = "體育Cosplay"
+[[type."1".categories.items]]
+value = "144"
+label = "女子高生製服"
+tag = "女子高生製服"
+[[type."1".categories.items]]
+value = "145"
+label = "學校泳裝"
+tag = "學校泳裝"
+[[type."1".categories.items]]
+value = "296"
+label = "高跟鞋"
+tag = "高跟鞋"
+
+[[type."1".categories]]
+cid = 5
+param = "c5"
+label = "其他"
+kind = "tag"
+[[type."1".categories.items]]
+value = "117"
+label = "人氣標題"
+tag = "人氣標題"
+[[type."1".categories.items]]
+value = "118"
+label = "惡搞"
+tag = "惡搞"
+[[type."1".categories.items]]
+value = "119"
+label = "戲劇"
+tag = "戲劇"
+[[type."1".categories.items]]
+value = "120"
+label = "店長推薦"
+tag = "店長推薦"
+[[type."1".categories.items]]
+value = "121"
+label = "知名女優"
+tag = "知名女優"
+[[type."1".categories.items]]
+value = "122"
+label = "最新影片"
+tag = "最新影片"
+[[type."1".categories.items]]
+value = "123"
+label = "動漫"
+tag = "動漫"
+[[type."1".categories.items]]
+value = "124"
+label = "獨占影片"
+tag = "獨占影片"
+[[type."1".categories.items]]
+value = "125"
+label = "復古"
+tag = "復古"
+[[type."1".categories.items]]
+value = "126"
+label = "金發"
+tag = "金發"
+[[type."1".categories.items]]
+value = "127"
+label = "寫真"
+tag = "寫真"
+[[type."1".categories.items]]
+value = "128"
+label = "正在上映"
+tag = "正在上映"
+[[type."1".categories.items]]
+value = "129"
+label = "懷舊"
+tag = "懷舊"
+[[type."1".categories.items]]
+value = "130"
+label = "精品收藏"
+tag = "精品收藏"
+[[type."1".categories.items]]
+value = "131"
+label = "DVD已售罄"
+tag = "DVD已售罄"
+[[type."1".categories.items]]
+value = "132"
+label = "週排名第一的作品"
+tag = "週排名第一的作品"
+[[type."1".categories.items]]
+value = "133"
+label = "2018暢銷Top100"
+tag = "2018暢銷Top100"
+
+[[type."1".categories]]
+cid = 9
+param = "c9"
+label = "時長"
+kind = "duration"
+[[type."1".categories.items]]
+value = "lt-45"
+label = "45分鍾以內"
+[[type."1".categories.items]]
+value = "45-90"
+label = "45-90分鍾"
+[[type."1".categories.items]]
+value = "90-120"
+label = "90-120分鍾"
+[[type."1".categories.items]]
+value = "gt-120"
+label = "120分鍾以上"
+
+[type."2"]
+name = "歐美"
+path = "/tags/western"
+[[type."2".categories]]
+cid = 10
+param = "c10"
+label = "基本"
+kind = "basic"
+[[type."2".categories.items]]
+value = "6"
+label = "可播放"
+filter = "playable"
+[[type."2".categories.items]]
+value = "7"
+label = "中字可播放"
+filter = "cnsub_playable"
+[[type."2".categories.items]]
+value = "1"
+label = "含磁鏈"
+filter = "magnets"
+[[type."2".categories.items]]
+value = "2"
+label = "含字幕"
+filter = "cnsub"
+[[type."2".categories.items]]
+value = "3"
+label = "含預覽圖"
+filter = "preview_images"
+[[type."2".categories.items]]
+value = "5"
+label = "含預覽視頻"
+filter = "preview_video"
+
+[[type."2".categories]]
+cid = 11
+param = "c11"
+label = "年份"
+kind = "year"
+[[type."2".categories.items]]
+value = "2026"
+label = "2026"
+[[type."2".categories.items]]
+value = "2025"
+label = "2025"
+[[type."2".categories.items]]
+value = "2024"
+label = "2024"
+[[type."2".categories.items]]
+value = "2023"
+label = "2023"
+[[type."2".categories.items]]
+value = "2022"
+label = "2022"
+[[type."2".categories.items]]
+value = "2021"
+label = "2021"
+[[type."2".categories.items]]
+value = "2020"
+label = "2020"
+[[type."2".categories.items]]
+value = "2019"
+label = "2019"
+[[type."2".categories.items]]
+value = "2018"
+label = "2018"
+[[type."2".categories.items]]
+value = "2017"
+label = "2017"
+[[type."2".categories.items]]
+value = "2016"
+label = "2016"
+[[type."2".categories.items]]
+value = "2015"
+label = "2015"
+[[type."2".categories.items]]
+value = "2014"
+label = "2014"
+[[type."2".categories.items]]
+value = "2013"
+label = "2013"
+[[type."2".categories.items]]
+value = "2012"
+label = "2012"
+[[type."2".categories.items]]
+value = "2011"
+label = "2011"
+[[type."2".categories.items]]
+value = "2010"
+label = "2010"
+[[type."2".categories.items]]
+value = "2009"
+label = "2009"
+[[type."2".categories.items]]
+value = "2008"
+label = "2008"
+[[type."2".categories.items]]
+value = "2007"
+label = "2007"
+[[type."2".categories.items]]
+value = "2006"
+label = "2006"
+[[type."2".categories.items]]
+value = "2005"
+label = "2005"
+[[type."2".categories.items]]
+value = "2004"
+label = "2004"
+
+[[type."2".categories]]
+cid = 0
+param = "c0"
+label = "主題"
+kind = "tag"
+[[type."2".categories.items]]
+value = "40"
+label = "按摩"
+tag = "按摩"
+[[type."2".categories.items]]
+value = "51"
+label = "騙色"
+tag = "騙色"
+[[type."2".categories.items]]
+value = "53"
+label = "按摩油"
+tag = "按摩油"
+[[type."2".categories.items]]
+value = "57"
+label = "女同性戀"
+tag = "女同性戀"
+[[type."2".categories.items]]
+value = "58"
+label = "成熟妈妈"
+tag = "成熟妈妈"
+[[type."2".categories.items]]
+value = "62"
+label = "綠帽男"
+tag = "綠帽男"
+[[type."2".categories.items]]
+value = "64"
+label = "採訪"
+tag = "採訪"
+[[type."2".categories.items]]
+value = "68"
+label = "跨種族"
+tag = "跨種族"
+[[type."2".categories.items]]
+value = "75"
+label = "亞洲人"
+tag = "亞洲人"
+[[type."2".categories.items]]
+value = "77"
+label = "拉丁美女"
+tag = "拉丁美女"
+[[type."2".categories.items]]
+value = "82"
+label = "奇聞趣事"
+tag = "奇聞趣事"
+[[type."2".categories.items]]
+value = "83"
+label = "運動健身"
+tag = "運動健身"
+[[type."2".categories.items]]
+value = "90"
+label = "第一人稱視角"
+tag = "第一人稱視角"
+[[type."2".categories.items]]
+value = "104"
+label = "情侶幻想"
+tag = "情侶幻想"
+[[type."2".categories.items]]
+value = "106"
+label = "婚禮"
+tag = "婚禮"
+[[type."2".categories.items]]
+value = "108"
+label = "汽車"
+tag = "汽車"
+[[type."2".categories.items]]
+value = "117"
+label = "戀物癖"
+tag = "戀物癖"
+[[type."2".categories.items]]
+value = "118"
+label = "微變態"
+tag = "微變態"
+[[type."2".categories.items]]
+value = "119"
+label = "SM"
+tag = "SM"
+[[type."2".categories.items]]
+value = "168"
+label = "派對"
+tag = "派對"
+[[type."2".categories.items]]
+value = "174"
+label = "芭蕾"
+tag = "芭蕾"
+[[type."2".categories.items]]
+value = "178"
+label = "人體彩繪"
+tag = "人體彩繪"
+[[type."2".categories.items]]
+value = "183"
+label = "業餘"
+tag = "業餘"
+[[type."2".categories.items]]
+value = "184"
+label = "聖誕"
+tag = "聖誕"
+[[type."2".categories.items]]
+value = "185"
+label = "萬聖節"
+tag = "萬聖節"
+[[type."2".categories.items]]
+value = "186"
+label = "感恩節"
+tag = "感恩節"
+[[type."2".categories.items]]
+value = "187"
+label = "復活節"
+tag = "復活節"
+[[type."2".categories.items]]
+value = "189"
+label = "瑜伽"
+tag = "瑜伽"
+[[type."2".categories.items]]
+value = "196"
+label = "足球"
+tag = "足球"
+[[type."2".categories.items]]
+value = "197"
+label = "保姆"
+tag = "保姆"
+[[type."2".categories.items]]
+value = "199"
+label = "桑拿"
+tag = "桑拿"
+[[type."2".categories.items]]
+value = "200"
+label = "軍事"
+tag = "軍事"
+[[type."2".categories.items]]
+value = "201"
+label = "遊戲"
+tag = "遊戲"
+[[type."2".categories.items]]
+value = "283"
+label = "歐洲人"
+tag = "歐洲人"
+[[type."2".categories.items]]
+value = "284"
+label = "俄國人"
+tag = "俄國人"
+
+[[type."2".categories]]
+cid = 1
+param = "c1"
+label = "體型"
+kind = "tag"
+[[type."2".categories.items]]
+value = "1"
+label = "褐髮"
+tag = "褐髮"
+[[type."2".categories.items]]
+value = "2"
+label = "貧乳"
+tag = "貧乳"
+[[type."2".categories.items]]
+value = "13"
+label = "巨乳"
+tag = "巨乳"
+[[type."2".categories.items]]
+value = "14"
+label = "金髮"
+tag = "金髮"
+[[type."2".categories.items]]
+value = "21"
+label = "陰毛"
+tag = "陰毛"
+[[type."2".categories.items]]
+value = "25"
+label = "紅頭髮"
+tag = "紅頭髮"
+[[type."2".categories.items]]
+value = "37"
+label = "大屁股"
+tag = "大屁股"
+[[type."2".categories.items]]
+value = "39"
+label = "黑髮"
+tag = "黑髮"
+[[type."2".categories.items]]
+value = "47"
+label = "藍色眼晴"
+tag = "藍色眼晴"
+[[type."2".categories.items]]
+value = "50"
+label = "大陰莖"
+tag = "大陰莖"
+[[type."2".categories.items]]
+value = "52"
+label = "黑人美女"
+tag = "黑人美女"
+[[type."2".categories.items]]
+value = "60"
+label = "自然乳房"
+tag = "自然乳房"
+[[type."2".categories.items]]
+value = "65"
+label = "小個子美女"
+tag = "小個子美女"
+[[type."2".categories.items]]
+value = "67"
+label = "曬痕"
+tag = "曬痕"
+[[type."2".categories.items]]
+value = "76"
+label = "瘦女孩"
+tag = "瘦女孩"
+[[type."2".categories.items]]
+value = "78"
+label = "白虎"
+tag = "白虎"
+[[type."2".categories.items]]
+value = "91"
+label = "豐滿"
+tag = "豐滿"
+[[type."2".categories.items]]
+value = "92"
+label = "曲線身材"
+tag = "曲線身材"
+[[type."2".categories.items]]
+value = "94"
+label = "勻稱身材"
+tag = "勻稱身材"
+[[type."2".categories.items]]
+value = "95"
+label = "雪白皮膚"
+tag = "雪白皮膚"
+[[type."2".categories.items]]
+value = "96"
+label = "曬黑皮膚"
+tag = "曬黑皮膚"
+[[type."2".categories.items]]
+value = "97"
+label = "小屁股"
+tag = "小屁股"
+[[type."2".categories.items]]
+value = "98"
+label = "翹臀"
+tag = "翹臀"
+[[type."2".categories.items]]
+value = "103"
+label = "修剪的陰毛"
+tag = "修剪的陰毛"
+[[type."2".categories.items]]
+value = "122"
+label = "紋身/穿孔"
+tag = "紋身/穿孔"
+[[type."2".categories.items]]
+value = "198"
+label = "大號美女"
+tag = "大號美女"
+[[type."2".categories.items]]
+value = "285"
+label = "肌肉發達"
+tag = "肌肉發達"
+[[type."2".categories.items]]
+value = "286"
+label = "短髮"
+tag = "短髮"
+
+[[type."2".categories]]
+cid = 2
+param = "c2"
+label = "行爲"
+kind = "tag"
+[[type."2".categories.items]]
+value = "3"
+label = "打飛機"
+tag = "打飛機"
+[[type."2".categories.items]]
+value = "4"
+label = "口交"
+tag = "口交"
+[[type."2".categories.items]]
+value = "5"
+label = "舔陰"
+tag = "舔陰"
+[[type."2".categories.items]]
+value = "6"
+label = "背入式"
+tag = "背入式"
+[[type."2".categories.items]]
+value = "7"
+label = "騎乘位"
+tag = "騎乘位"
+[[type."2".categories.items]]
+value = "8"
+label = "站立抽插"
+tag = "站立抽插"
+[[type."2".categories.items]]
+value = "9"
+label = "傳教士"
+tag = "傳教士"
+[[type."2".categories.items]]
+value = "10"
+label = "俯臥後入式"
+tag = "俯臥後入式"
+[[type."2".categories.items]]
+value = "11"
+label = "顏射"
+tag = "顏射"
+[[type."2".categories.items]]
+value = "12"
+label = "69"
+tag = "69"
+[[type."2".categories.items]]
+value = "15"
+label = "射精"
+tag = "射精"
+[[type."2".categories.items]]
+value = "16"
+label = "側躺後入"
+tag = "側躺後入"
+[[type."2".categories.items]]
+value = "17"
+label = "內射"
+tag = "內射"
+[[type."2".categories.items]]
+value = "18"
+label = "乳交"
+tag = "乳交"
+[[type."2".categories.items]]
+value = "20"
+label = "3P"
+tag = "3P"
+[[type."2".categories.items]]
+value = "22"
+label = "前吞後入"
+tag = "前吞後入"
+[[type."2".categories.items]]
+value = "23"
+label = "肛交"
+tag = "肛交"
+[[type."2".categories.items]]
+value = "24"
+label = "雙插"
+tag = "雙插"
+[[type."2".categories.items]]
+value = "26"
+label = "深喉"
+tag = "深喉"
+[[type."2".categories.items]]
+value = "27"
+label = "兩男一女"
+tag = "兩男一女"
+[[type."2".categories.items]]
+value = "28"
+label = "手淫"
+tag = "手淫"
+[[type."2".categories.items]]
+value = "29"
+label = "潮吹"
+tag = "潮吹"
+[[type."2".categories.items]]
+value = "30"
+label = "站立背入式"
+tag = "站立背入式"
+[[type."2".categories.items]]
+value = "32"
+label = "兩男兩女"
+tag = "兩男兩女"
+[[type."2".categories.items]]
+value = "33"
+label = "舔肛"
+tag = "舔肛"
+[[type."2".categories.items]]
+value = "34"
+label = "4P"
+tag = "4P"
+[[type."2".categories.items]]
+value = "35"
+label = "兩女一男"
+tag = "兩女一男"
+[[type."2".categories.items]]
+value = "36"
+label = "顏面騎乘"
+tag = "顏面騎乘"
+[[type."2".categories.items]]
+value = "38"
+label = "肛門擴張"
+tag = "肛門擴張"
+[[type."2".categories.items]]
+value = "41"
+label = "接吻"
+tag = "接吻"
+[[type."2".categories.items]]
+value = "42"
+label = "打屁股"
+tag = "打屁股"
+[[type."2".categories.items]]
+value = "43"
+label = "群交"
+tag = "群交"
+[[type."2".categories.items]]
+value = "44"
+label = "肛交轉口交"
+tag = "肛交轉口交"
+[[type."2".categories.items]]
+value = "45"
+label = "多男對一女"
+tag = "多男對一女"
+[[type."2".categories.items]]
+value = "46"
+label = "肛門射精"
+tag = "肛門射精"
+[[type."2".categories.items]]
+value = "48"
+label = "旁觀"
+tag = "旁觀"
+[[type."2".categories.items]]
+value = "49"
+label = "偷窺"
+tag = "偷窺"
+[[type."2".categories.items]]
+value = "54"
+label = "打樁式"
+tag = "打樁式"
+[[type."2".categories.items]]
+value = "71"
+label = "蕾絲剪刀式"
+tag = "蕾絲剪刀式"
+[[type."2".categories.items]]
+value = "72"
+label = "電動馬鞍"
+tag = "電動馬鞍"
+[[type."2".categories.items]]
+value = "73"
+label = "緊縛"
+tag = "緊縛"
+[[type."2".categories.items]]
+value = "74"
+label = "玩具"
+tag = "玩具"
+[[type."2".categories.items]]
+value = "79"
+label = "傳教剪刀式"
+tag = "傳教剪刀式"
+[[type."2".categories.items]]
+value = "84"
+label = "粗暴性愛"
+tag = "粗暴性愛"
+[[type."2".categories.items]]
+value = "87"
+label = "調教"
+tag = "調教"
+[[type."2".categories.items]]
+value = "115"
+label = "足交"
+tag = "足交"
+[[type."2".categories.items]]
+value = "116"
+label = "小便"
+tag = "小便"
+[[type."2".categories.items]]
+value = "120"
+label = "吞精"
+tag = "吞精"
+[[type."2".categories.items]]
+value = "121"
+label = "精液交換"
+tag = "精液交換"
+[[type."2".categories.items]]
+value = "169"
+label = "脫衣舞"
+tag = "脫衣舞"
+[[type."2".categories.items]]
+value = "171"
+label = "疊屁股"
+tag = "疊屁股"
+[[type."2".categories.items]]
+value = "173"
+label = "換妻"
+tag = "換妻"
+[[type."2".categories.items]]
+value = "188"
+label = "拳交"
+tag = "拳交"
+[[type."2".categories.items]]
+value = "191"
+label = "口塞器"
+tag = "口塞器"
+[[type."2".categories.items]]
+value = "194"
+label = "流汗"
+tag = "流汗"
+
+[[type."2".categories]]
+cid = 3
+param = "c3"
+label = "服裝"
+kind = "tag"
+[[type."2".categories.items]]
+value = "31"
+label = "蕾絲"
+tag = "蕾絲"
+[[type."2".categories.items]]
+value = "55"
+label = "高跟鞋"
+tag = "高跟鞋"
+[[type."2".categories.items]]
+value = "56"
+label = "絲襪"
+tag = "絲襪"
+[[type."2".categories.items]]
+value = "59"
+label = "吊帶"
+tag = "吊帶"
+[[type."2".categories.items]]
+value = "61"
+label = "比基尼"
+tag = "比基尼"
+[[type."2".categories.items]]
+value = "63"
+label = "眼鏡"
+tag = "眼鏡"
+[[type."2".categories.items]]
+value = "70"
+label = "眼罩"
+tag = "眼罩"
+[[type."2".categories.items]]
+value = "86"
+label = "制服"
+tag = "制服"
+[[type."2".categories.items]]
+value = "100"
+label = "牛仔褲"
+tag = "牛仔褲"
+[[type."2".categories.items]]
+value = "101"
+label = "膠乳"
+tag = "膠乳"
+[[type."2".categories.items]]
+value = "102"
+label = "靴子"
+tag = "靴子"
+[[type."2".categories.items]]
+value = "130"
+label = "緊身衣"
+tag = "緊身衣"
+[[type."2".categories.items]]
+value = "134"
+label = "吊襪腰帶"
+tag = "吊襪腰帶"
+[[type."2".categories.items]]
+value = "148"
+label = "背心"
+tag = "背心"
+[[type."2".categories.items]]
+value = "149"
+label = "裙子"
+tag = "裙子"
+[[type."2".categories.items]]
+value = "150"
+label = "短裙"
+tag = "短裙"
+[[type."2".categories.items]]
+value = "151"
+label = "短褲"
+tag = "短褲"
+[[type."2".categories.items]]
+value = "152"
+label = "綁腿"
+tag = "綁腿"
+[[type."2".categories.items]]
+value = "153"
+label = "太陽鏡"
+tag = "太陽鏡"
+[[type."2".categories.items]]
+value = "154"
+label = "帽子"
+tag = "帽子"
+[[type."2".categories.items]]
+value = "155"
+label = "襯衫"
+tag = "襯衫"
+[[type."2".categories.items]]
+value = "162"
+label = "睡衣"
+tag = "睡衣"
+[[type."2".categories.items]]
+value = "164"
+label = "內褲"
+tag = "內褲"
+[[type."2".categories.items]]
+value = "172"
+label = "牛仔短褲"
+tag = "牛仔短褲"
+
+[[type."2".categories]]
+cid = 4
+param = "c4"
+label = "地點"
+kind = "tag"
+[[type."2".categories.items]]
+value = "66"
+label = "戶外"
+tag = "戶外"
+[[type."2".categories.items]]
+value = "105"
+label = "浴室"
+tag = "浴室"
+[[type."2".categories.items]]
+value = "107"
+label = "海灘"
+tag = "海灘"
+[[type."2".categories.items]]
+value = "109"
+label = "泳池"
+tag = "泳池"
+[[type."2".categories.items]]
+value = "110"
+label = "辦公室"
+tag = "辦公室"
+[[type."2".categories.items]]
+value = "111"
+label = "車庫"
+tag = "車庫"
+[[type."2".categories.items]]
+value = "112"
+label = "停車場"
+tag = "停車場"
+[[type."2".categories.items]]
+value = "113"
+label = "船"
+tag = "船"
+[[type."2".categories.items]]
+value = "125"
+label = "酒吧"
+tag = "酒吧"
+[[type."2".categories.items]]
+value = "126"
+label = "餐廳"
+tag = "餐廳"
+[[type."2".categories.items]]
+value = "158"
+label = "廚房"
+tag = "廚房"
+[[type."2".categories.items]]
+value = "159"
+label = "室內"
+tag = "室內"
+[[type."2".categories.items]]
+value = "160"
+label = "浴缸"
+tag = "浴缸"
+[[type."2".categories.items]]
+value = "163"
+label = "酒店房間"
+tag = "酒店房間"
+[[type."2".categories.items]]
+value = "165"
+label = "監獄"
+tag = "監獄"
+[[type."2".categories.items]]
+value = "175"
+label = "更衣室"
+tag = "更衣室"
+[[type."2".categories.items]]
+value = "176"
+label = "醫院"
+tag = "醫院"
+[[type."2".categories.items]]
+value = "177"
+label = "公園"
+tag = "公園"
+[[type."2".categories.items]]
+value = "181"
+label = "圖書館"
+tag = "圖書館"
+[[type."2".categories.items]]
+value = "182"
+label = "劇院"
+tag = "劇院"
+[[type."2".categories.items]]
+value = "190"
+label = "尋歡洞"
+tag = "尋歡洞"
+[[type."2".categories.items]]
+value = "281"
+label = "臥室"
+tag = "臥室"
+[[type."2".categories.items]]
+value = "282"
+label = "客廳"
+tag = "客廳"
+
+[[type."2".categories]]
+cid = 5
+param = "c5"
+label = "角色"
+kind = "tag"
+[[type."2".categories.items]]
+value = "69"
+label = "少女"
+tag = "少女"
+[[type."2".categories.items]]
+value = "88"
+label = "醫生/護士"
+tag = "醫生/護士"
+[[type."2".categories.items]]
+value = "89"
+label = "性愛專家"
+tag = "性愛專家"
+[[type."2".categories.items]]
+value = "93"
+label = "熟女"
+tag = "熟女"
+[[type."2".categories.items]]
+value = "114"
+label = "媽媽"
+tag = "媽媽"
+[[type."2".categories.items]]
+value = "123"
+label = "女抖S"
+tag = "女抖S"
+[[type."2".categories.items]]
+value = "124"
+label = "抖M"
+tag = "抖M"
+[[type."2".categories.items]]
+value = "127"
+label = "妻子"
+tag = "妻子"
+[[type."2".categories.items]]
+value = "128"
+label = "拉拉隊長"
+tag = "拉拉隊長"
+[[type."2".categories.items]]
+value = "129"
+label = "廚師"
+tag = "廚師"
+[[type."2".categories.items]]
+value = "131"
+label = "罪犯"
+tag = "罪犯"
+[[type."2".categories.items]]
+value = "132"
+label = "醫生"
+tag = "醫生"
+[[type."2".categories.items]]
+value = "133"
+label = "消防隊員"
+tag = "消防隊員"
+[[type."2".categories.items]]
+value = "135"
+label = "女童子軍"
+tag = "女童子軍"
+[[type."2".categories.items]]
+value = "136"
+label = "救生員"
+tag = "救生員"
+[[type."2".categories.items]]
+value = "137"
+label = "女傭"
+tag = "女傭"
+[[type."2".categories.items]]
+value = "138"
+label = "維修工"
+tag = "維修工"
+[[type."2".categories.items]]
+value = "139"
+label = "水管工"
+tag = "水管工"
+[[type."2".categories.items]]
+value = "140"
+label = "警察"
+tag = "警察"
+[[type."2".categories.items]]
+value = "141"
+label = "囚犯"
+tag = "囚犯"
+[[type."2".categories.items]]
+value = "142"
+label = "水手"
+tag = "水手"
+[[type."2".categories.items]]
+value = "143"
+label = "女學生"
+tag = "女學生"
+[[type."2".categories.items]]
+value = "144"
+label = "女戰士"
+tag = "女戰士"
+[[type."2".categories.items]]
+value = "145"
+label = "特務"
+tag = "特務"
+[[type."2".categories.items]]
+value = "146"
+label = "老師"
+tag = "老師"
+[[type."2".categories.items]]
+value = "147"
+label = "女服務員"
+tag = "女服務員"
+[[type."2".categories.items]]
+value = "156"
+label = "秘書"
+tag = "秘書"
+[[type."2".categories.items]]
+value = "157"
+label = "女商人"
+tag = "女商人"
+[[type."2".categories.items]]
+value = "166"
+label = "法官"
+tag = "法官"
+[[type."2".categories.items]]
+value = "167"
+label = "律師"
+tag = "律師"
+[[type."2".categories.items]]
+value = "179"
+label = "空姐"
+tag = "空姐"
+[[type."2".categories.items]]
+value = "180"
+label = "老闆"
+tag = "老闆"
+[[type."2".categories.items]]
+value = "192"
+label = "繼女"
+tag = "繼女"
+[[type."2".categories.items]]
+value = "195"
+label = "角色扮演"
+tag = "角色扮演"
+[[type."2".categories.items]]
+value = "486"
+label = "女友"
+tag = "女友"
+[[type."2".categories.items]]
+value = "487"
+label = "女神"
+tag = "女神"
+
+[[type."2".categories]]
+cid = 6
+param = "c6"
+label = "其他"
+kind = "tag"
+[[type."2".categories.items]]
+value = "19"
+label = "獨占"
+tag = "獨占"
+[[type."2".categories.items]]
+value = "161"
+label = "幕後花絮"
+tag = "幕後花絮"
+[[type."2".categories.items]]
+value = "170"
+label = "其他"
+tag = "其他"
+[[type."2".categories.items]]
+value = "193"
+label = "粉絲作品"
+tag = "粉絲作品"
+
+[[type."2".categories]]
+cid = 9
+param = "c9"
+label = "時長"
+kind = "duration"
+[[type."2".categories.items]]
+value = "lt-45"
+label = "45分鍾以內"
+[[type."2".categories.items]]
+value = "45-90"
+label = "45-90分鍾"
+[[type."2".categories.items]]
+value = "90-120"
+label = "90-120分鍾"
+[[type."2".categories.items]]
+value = "gt-120"
+label = "120分鍾以上"
+
+[type."3"]
+name = "FC2"
+path = "/tags/fc2"
+[[type."3".categories]]
+cid = 10
+param = "c10"
+label = "基本"
+kind = "basic"
+[[type."3".categories.items]]
+value = "6"
+label = "可播放"
+filter = "playable"
+[[type."3".categories.items]]
+value = "1"
+label = "含磁鏈"
+filter = "magnets"
+[[type."3".categories.items]]
+value = "3"
+label = "含預覽圖"
+filter = "preview_images"
+
+[[type."3".categories]]
+cid = 11
+param = "c11"
+label = "年份"
+kind = "year"
+[[type."3".categories.items]]
+value = "2026"
+label = "2026"
+[[type."3".categories.items]]
+value = "2025"
+label = "2025"
+[[type."3".categories.items]]
+value = "2024"
+label = "2024"
+[[type."3".categories.items]]
+value = "2023"
+label = "2023"
+[[type."3".categories.items]]
+value = "2022"
+label = "2022"
+[[type."3".categories.items]]
+value = "2021"
+label = "2021"
+[[type."3".categories.items]]
+value = "2020"
+label = "2020"
+[[type."3".categories.items]]
+value = "2019"
+label = "2019"
+[[type."3".categories.items]]
+value = "2018"
+label = "2018"
+[[type."3".categories.items]]
+value = "2017"
+label = "2017"
+[[type."3".categories.items]]
+value = "2016"
+label = "2016"
+[[type."3".categories.items]]
+value = "2015"
+label = "2015"
+[[type."3".categories.items]]
+value = "2014"
+label = "2014"
+[[type."3".categories.items]]
+value = "2013"
+label = "2013"
+[[type."3".categories.items]]
+value = "2012"
+label = "2012"
+[[type."3".categories.items]]
+value = "2011"
+label = "2011"
+[[type."3".categories.items]]
+value = "2010"
+label = "2010"
+
+[[type."3".categories]]
+cid = 1
+param = "c1"
+label = "标签"
+kind = "tag"
+[[type."3".categories.items]]
+value = "42"
+label = "家庭主婦"
+tag = "家庭主婦"
+[[type."3".categories.items]]
+value = "29"
+label = "美少女"
+tag = "美少女"
+[[type."3".categories.items]]
+value = "30"
+label = "自拍"
+tag = "自拍"
+[[type."3".categories.items]]
+value = "31"
+label = "年輕"
+tag = "年輕"
+[[type."3".categories.items]]
+value = "32"
+label = "露出"
+tag = "露出"
+[[type."3".categories.items]]
+value = "33"
+label = "電車"
+tag = "電車"
+[[type."3".categories.items]]
+value = "34"
+label = "騎乘位"
+tag = "騎乘位"
+[[type."3".categories.items]]
+value = "35"
+label = "高清"
+tag = "高清"
+[[type."3".categories.items]]
+value = "36"
+label = "3P"
+tag = "3P"
+[[type."3".categories.items]]
+value = "37"
+label = "妻子出軌"
+tag = "妻子出軌"
+[[type."3".categories.items]]
+value = "38"
+label = "吞精"
+tag = "吞精"
+[[type."3".categories.items]]
+value = "39"
+label = "手淫"
+tag = "手淫"
+[[type."3".categories.items]]
+value = "40"
+label = "按摩"
+tag = "按摩"
+[[type."3".categories.items]]
+value = "41"
+label = "視頻聊天"
+tag = "視頻聊天"
+[[type."3".categories.items]]
+value = "28"
+label = "美女"
+tag = "美女"
+[[type."3".categories.items]]
+value = "43"
+label = "人妻"
+tag = "人妻"
+[[type."3".categories.items]]
+value = "44"
+label = "口內射精"
+tag = "口內射精"
+[[type."3".categories.items]]
+value = "45"
+label = "女大學生"
+tag = "女大學生"
+[[type."3".categories.items]]
+value = "46"
+label = "人母"
+tag = "人母"
+[[type."3".categories.items]]
+value = "47"
+label = "字幕"
+tag = "字幕"
+[[type."3".categories.items]]
+value = "48"
+label = "泳衣"
+tag = "泳衣"
+[[type."3".categories.items]]
+value = "49"
+label = "無套性交"
+tag = "無套性交"
+[[type."3".categories.items]]
+value = "50"
+label = "童顔"
+tag = "童顔"
+[[type."3".categories.items]]
+value = "51"
+label = "車內性愛"
+tag = "車內性愛"
+[[type."3".categories.items]]
+value = "52"
+label = "金發"
+tag = "金發"
+[[type."3".categories.items]]
+value = "53"
+label = "母乳"
+tag = "母乳"
+[[type."3".categories.items]]
+value = "54"
+label = "肛交"
+tag = "肛交"
+[[type."3".categories.items]]
+value = "55"
+label = "曬黑"
+tag = "曬黑"
+[[type."3".categories.items]]
+value = "15"
+label = "模特兒"
+tag = "模特兒"
+[[type."3".categories.items]]
+value = "2"
+label = "SM"
+tag = "SM"
+[[type."3".categories.items]]
+value = "3"
+label = "其他"
+tag = "其他"
+[[type."3".categories.items]]
+value = "4"
+label = "偶像"
+tag = "偶像"
+[[type."3".categories.items]]
+value = "5"
+label = "成人"
+tag = "成人"
+[[type."3".categories.items]]
+value = "6"
+label = "日本動漫"
+tag = "日本動漫"
+[[type."3".categories.items]]
+value = "7"
+label = "原作"
+tag = "原作"
+[[type."3".categories.items]]
+value = "8"
+label = "男同"
+tag = "男同"
+[[type."3".categories.items]]
+value = "9"
+label = "角色扮演"
+tag = "角色扮演"
+[[type."3".categories.items]]
+value = "10"
+label = "苗條"
+tag = "苗條"
+[[type."3".categories.items]]
+value = "11"
+label = "私人攝影"
+tag = "私人攝影"
+[[type."3".categories.items]]
+value = "12"
+label = "白虎"
+tag = "白虎"
+[[type."3".categories.items]]
+value = "13"
+label = "戀物癖"
+tag = "戀物癖"
+[[type."3".categories.items]]
+value = "14"
+label = "口交"
+tag = "口交"
+[[type."3".categories.items]]
+value = "1"
+label = "辦公室美女"
+tag = "辦公室美女"
+[[type."3".categories.items]]
+value = "16"
+label = "女同"
+tag = "女同"
+[[type."3".categories.items]]
+value = "17"
+label = "內褲"
+tag = "內褲"
+[[type."3".categories.items]]
+value = "18"
+label = "內射"
+tag = "內射"
+[[type."3".categories.items]]
+value = "19"
+label = "制服"
+tag = "制服"
+[[type."3".categories.items]]
+value = "20"
+label = "可愛"
+tag = "可愛"
+[[type."3".categories.items]]
+value = "21"
+label = "巨乳"
+tag = "巨乳"
+[[type."3".categories.items]]
+value = "22"
+label = "流出"
+tag = "流出"
+[[type."3".categories.items]]
+value = "23"
+label = "海外"
+tag = "海外"
+[[type."3".categories.items]]
+value = "24"
+label = "無碼"
+tag = "無碼"
+[[type."3".categories.items]]
+value = "25"
+label = "熟女"
+tag = "熟女"
+[[type."3".categories.items]]
+value = "26"
+label = "素人"
+tag = "素人"
+[[type."3".categories.items]]
+value = "27"
+label = "美乳"
+tag = "美乳"
+
+[[type."3".categories]]
+cid = 9
+param = "c9"
+label = "時長"
+kind = "duration"
+[[type."3".categories.items]]
+value = "lt-45"
+label = "45分鍾以內"
+[[type."3".categories.items]]
+value = "45-90"
+label = "45-90分鍾"
+[[type."3".categories.items]]
+value = "90-120"
+label = "90-120分鍾"
+[[type."3".categories.items]]
+value = "gt-120"
+label = "120分鍾以上"
+
+[type."4"]
+name = "動漫"
+path = "/tags/anime"
+[[type."4".categories]]
+cid = 10
+param = "c10"
+label = "基本"
+kind = "basic"
+[[type."4".categories.items]]
+value = "6"
+label = "可播放"
+filter = "playable"
+[[type."4".categories.items]]
+value = "1"
+label = "可下載"
+filter = "magnets"
+[[type."4".categories.items]]
+value = "2"
+label = "含字幕"
+filter = "cnsub"
+[[type."4".categories.items]]
+value = "3"
+label = "含預覽圖"
+filter = "preview_images"
+[[type."4".categories.items]]
+value = "5"
+label = "含預覽視頻"
+filter = "preview_video"
+
+[[type."4".categories]]
+cid = 11
+param = "c11"
+label = "年份"
+kind = "year"
+[[type."4".categories.items]]
+value = "2026"
+label = "2026"
+[[type."4".categories.items]]
+value = "2025"
+label = "2025"
+[[type."4".categories.items]]
+value = "2024"
+label = "2024"
+[[type."4".categories.items]]
+value = "2023"
+label = "2023"
+[[type."4".categories.items]]
+value = "2022"
+label = "2022"
+[[type."4".categories.items]]
+value = "2021"
+label = "2021"
+[[type."4".categories.items]]
+value = "2020"
+label = "2020"
+[[type."4".categories.items]]
+value = "2019"
+label = "2019"
+[[type."4".categories.items]]
+value = "2018"
+label = "2018"
+[[type."4".categories.items]]
+value = "2017"
+label = "2017"
+[[type."4".categories.items]]
+value = "2016"
+label = "2016"
+[[type."4".categories.items]]
+value = "2015"
+label = "2015"
+[[type."4".categories.items]]
+value = "2014"
+label = "2014"
+[[type."4".categories.items]]
+value = "2013"
+label = "2013"
+[[type."4".categories.items]]
+value = "2012"
+label = "2012"
+[[type."4".categories.items]]
+value = "2011"
+label = "2011"
+[[type."4".categories.items]]
+value = "2010"
+label = "2010"
+[[type."4".categories.items]]
+value = "2009"
+label = "2009"
+[[type."4".categories.items]]
+value = "2008"
+label = "2008"
+[[type."4".categories.items]]
+value = "2007"
+label = "2007"
+[[type."4".categories.items]]
+value = "2006"
+label = "2006"
+[[type."4".categories.items]]
+value = "2005"
+label = "2005"
+[[type."4".categories.items]]
+value = "2004"
+label = "2004"
+
+[[type."4".categories]]
+cid = 0
+param = "c0"
+label = "主題"
+kind = "tag"
+[[type."4".categories.items]]
+value = "1"
+label = "動作/戰鬥"
+tag = "動作/戰鬥"
+[[type."4".categories.items]]
+value = "3"
+label = "機器人"
+tag = "機器人"
+[[type."4".categories.items]]
+value = "4"
+label = "淫亂真實"
+tag = "淫亂真實"
+[[type."4".categories.items]]
+value = "5"
+label = "科幻小說"
+tag = "科幻小說"
+[[type."4".categories.items]]
+value = "6"
+label = "SM"
+tag = "SM"
+[[type."4".categories.items]]
+value = "7"
+label = "汽車性愛"
+tag = "汽車性愛"
+[[type."4".categories.items]]
+value = "8"
+label = "學校作品"
+tag = "學校作品"
+[[type."4".categories.items]]
+value = "10"
+label = "亂倫"
+tag = "亂倫"
+[[type."4".categories.items]]
+value = "11"
+label = "懸疑"
+tag = "懸疑"
+[[type."4".categories.items]]
+value = "12"
+label = "歷史劇"
+tag = "歷史劇"
+[[type."4".categories.items]]
+value = "13"
+label = "運動"
+tag = "運動"
+[[type."4".categories.items]]
+value = "14"
+label = "其他戀物癖"
+tag = "其他戀物癖"
+[[type."4".categories.items]]
+value = "15"
+label = "暗黑系"
+tag = "暗黑系"
+[[type."4".categories.items]]
+value = "16"
+label = "內衣"
+tag = "內衣"
+[[type."4".categories.items]]
+value = "17"
+label = "幻想"
+tag = "幻想"
+[[type."4".categories.items]]
+value = "18"
+label = "恐怖"
+tag = "恐怖"
+[[type."4".categories.items]]
+value = "19"
+label = "男同性戀"
+tag = "男同性戀"
+[[type."4".categories.items]]
+value = "20"
+label = "妄想"
+tag = "妄想"
+[[type."4".categories.items]]
+value = "21"
+label = "浪漫喜劇"
+tag = "浪漫喜劇"
+[[type."4".categories.items]]
+value = "22"
+label = "亂交"
+tag = "亂交"
+[[type."4".categories.items]]
+value = "23"
+label = "女同性戀"
+tag = "女同性戀"
+[[type."4".categories.items]]
+value = "24"
+label = "戀愛"
+tag = "戀愛"
+[[type."4".categories.items]]
+value = "25"
+label = "3D"
+tag = "3D"
+
+[[type."4".categories]]
+cid = 1
+param = "c1"
+label = "角色"
+kind = "tag"
+[[type."4".categories.items]]
+value = "26"
+label = "偶像/名人"
+tag = "偶像/名人"
+[[type."4".categories.items]]
+value = "27"
+label = "姐妹"
+tag = "姐妹"
+[[type."4".categories.items]]
+value = "28"
+label = "女服務員"
+tag = "女服務員"
+[[type."4".categories.items]]
+value = "29"
+label = "OL"
+tag = "OL"
+[[type."4".categories.items]]
+value = "30"
+label = "母親"
+tag = "母親"
+[[type."4".categories.items]]
+value = "31"
+label = "女主人"
+tag = "女主人"
+[[type."4".categories.items]]
+value = "32"
+label = "兒時的朋友"
+tag = "兒時的朋友"
+[[type."4".categories.items]]
+value = "33"
+label = "千金小姐"
+tag = "千金小姐"
+[[type."4".categories.items]]
+value = "34"
+label = "姐姐"
+tag = "姐姐"
+[[type."4".categories.items]]
+value = "35"
+label = "公主"
+tag = "公主"
+[[type."4".categories.items]]
+value = "36"
+label = "洗澡"
+tag = "洗澡"
+[[type."4".categories.items]]
+value = "37"
+label = "女教師"
+tag = "女教師"
+[[type."4".categories.items]]
+value = "38"
+label = "女戰士"
+tag = "女戰士"
+[[type."4".categories.items]]
+value = "39"
+label = "格鬥家"
+tag = "格鬥家"
+[[type."4".categories.items]]
+value = "40"
+label = "導師"
+tag = "導師"
+[[type."4".categories.items]]
+value = "41"
+label = "護士"
+tag = "護士"
+[[type."4".categories.items]]
+value = "42"
+label = "岳母"
+tag = "岳母"
+[[type."4".categories.items]]
+value = "43"
+label = "辣妹"
+tag = "辣妹"
+[[type."4".categories.items]]
+value = "44"
+label = "女忍者"
+tag = "女忍者"
+[[type."4".categories.items]]
+value = "45"
+label = "修女"
+tag = "修女"
+[[type."4".categories.items]]
+value = "46"
+label = "各種職業"
+tag = "各種職業"
+[[type."4".categories.items]]
+value = "47"
+label = "熟女"
+tag = "熟女"
+[[type."4".categories.items]]
+value = "48"
+label = "女醫生"
+tag = "女醫生"
+[[type."4".categories.items]]
+value = "49"
+label = "女主播"
+tag = "女主播"
+[[type."4".categories.items]]
+value = "50"
+label = "女大學生"
+tag = "女大學生"
+[[type."4".categories.items]]
+value = "51"
+label = "女學生"
+tag = "女學生"
+[[type."4".categories.items]]
+value = "52"
+label = "其他學生"
+tag = "其他學生"
+[[type."4".categories.items]]
+value = "53"
+label = "啦啦隊員"
+tag = "啦啦隊員"
+[[type."4".categories.items]]
+value = "54"
+label = "痴女"
+tag = "痴女"
+[[type."4".categories.items]]
+value = "55"
+label = "蠻橫嬌羞"
+tag = "蠻橫嬌羞"
+[[type."4".categories.items]]
+value = "56"
+label = "偷窺"
+tag = "偷窺"
+[[type."4".categories.items]]
+value = "57"
+label = "孕婦"
+tag = "孕婦"
+[[type."4".categories.items]]
+value = "58"
+label = "閨蜜"
+tag = "閨蜜"
+[[type."4".categories.items]]
+value = "59"
+label = "新娘"
+tag = "新娘"
+[[type."4".categories.items]]
+value = "61"
+label = "人妻"
+tag = "人妻"
+[[type."4".categories.items]]
+value = "62"
+label = "美少女"
+tag = "美少女"
+[[type."4".categories.items]]
+value = "63"
+label = "寡婦"
+tag = "寡婦"
+[[type."4".categories.items]]
+value = "64"
+label = "養母/養女"
+tag = "養母/養女"
+[[type."4".categories.items]]
+value = "65"
+label = "女傭"
+tag = "女傭"
+[[type."4".categories.items]]
+value = "66"
+label = "戶外露出"
+tag = "戶外露出"
+[[type."4".categories.items]]
+value = "67"
+label = "少妻"
+tag = "少妻"
+
+[[type."4".categories]]
+cid = 2
+param = "c2"
+label = "行爲"
+kind = "tag"
+[[type."4".categories.items]]
+value = "68"
+label = "肛門"
+tag = "肛門"
+[[type."4".categories.items]]
+value = "69"
+label = "猥褻"
+tag = "猥褻"
+[[type."4".categories.items]]
+value = "70"
+label = "喝尿"
+tag = "喝尿"
+[[type."4".categories.items]]
+value = "71"
+label = "手淫"
+tag = "手淫"
+[[type."4".categories.items]]
+value = "72"
+label = "玩具"
+tag = "玩具"
+[[type."4".categories.items]]
+value = "73"
+label = "監禁"
+tag = "監禁"
+[[type."4".categories.items]]
+value = "74"
+label = "灌腸"
+tag = "灌腸"
+[[type."4".categories.items]]
+value = "75"
+label = "顏射"
+tag = "顏射"
+[[type."4".categories.items]]
+value = "76"
+label = "騎乘位"
+tag = "騎乘位"
+[[type."4".categories.items]]
+value = "77"
+label = "鬼畜"
+tag = "鬼畜"
+[[type."4".categories.items]]
+value = "78"
+label = "舔陰"
+tag = "舔陰"
+[[type."4".categories.items]]
+value = "79"
+label = "拘束"
+tag = "拘束"
+[[type."4".categories.items]]
+value = "80"
+label = "吞精"
+tag = "吞精"
+[[type."4".categories.items]]
+value = "81"
+label = "潮吹"
+tag = "潮吹"
+[[type."4".categories.items]]
+value = "82"
+label = "69"
+tag = "69"
+[[type."4".categories.items]]
+value = "83"
+label = "捆綁/束縛"
+tag = "捆綁/束縛"
+[[type."4".categories.items]]
+value = "84"
+label = "羞恥"
+tag = "羞恥"
+[[type."4".categories.items]]
+value = "85"
+label = "觸手"
+tag = "觸手"
+[[type."4".categories.items]]
+value = "86"
+label = "糞便"
+tag = "糞便"
+[[type."4".categories.items]]
+value = "87"
+label = "打手槍"
+tag = "打手槍"
+[[type."4".categories.items]]
+value = "88"
+label = "體內射精"
+tag = "體內射精"
+[[type."4".categories.items]]
+value = "89"
+label = "屈辱"
+tag = "屈辱"
+[[type."4".categories.items]]
+value = "90"
+label = "按摩棒"
+tag = "按摩棒"
+[[type."4".categories.items]]
+value = "91"
+label = "乳交"
+tag = "乳交"
+[[type."4".categories.items]]
+value = "92"
+label = "口交"
+tag = "口交"
+[[type."4".categories.items]]
+value = "93"
+label = "集體顏射"
+tag = "集體顏射"
+[[type."4".categories.items]]
+value = "94"
+label = "放尿"
+tag = "放尿"
+[[type."4".categories.items]]
+value = "95"
+label = "母乳"
+tag = "母乳"
+[[type."4".categories.items]]
+value = "96"
+label = "跳蛋"
+tag = "跳蛋"
+[[type."4".categories.items]]
+value = "97"
+label = "多P"
+tag = "多P"
+
+[[type."4".categories]]
+cid = 3
+param = "c3"
+label = "體型"
+kind = "tag"
+[[type."4".categories.items]]
+value = "98"
+label = "巨乳"
+tag = "巨乳"
+[[type."4".categories.items]]
+value = "99"
+label = "處女"
+tag = "處女"
+[[type."4".categories.items]]
+value = "100"
+label = "正太控"
+tag = "正太控"
+[[type."4".categories.items]]
+value = "101"
+label = "苗條"
+tag = "苗條"
+[[type."4".categories.items]]
+value = "102"
+label = "貧乳/微乳"
+tag = "貧乳/微乳"
+[[type."4".categories.items]]
+value = "103"
+label = "雙性人"
+tag = "雙性人"
+[[type."4".categories.items]]
+value = "104"
+label = "瘦小身型"
+tag = "瘦小身型"
+[[type."4".categories.items]]
+value = "105"
+label = "眼鏡"
+tag = "眼鏡"
+
+[[type."4".categories]]
+cid = 4
+param = "c4"
+label = "服裝"
+kind = "tag"
+[[type."4".categories.items]]
+value = "106"
+label = "圍裙"
+tag = "圍裙"
+[[type."4".categories.items]]
+value = "107"
+label = "校服"
+tag = "校服"
+[[type."4".categories.items]]
+value = "108"
+label = "學校泳裝"
+tag = "學校泳裝"
+[[type."4".categories.items]]
+value = "109"
+label = "角色扮演"
+tag = "角色扮演"
+[[type."4".categories.items]]
+value = "110"
+label = "水手套裝"
+tag = "水手套裝"
+[[type."4".categories.items]]
+value = "111"
+label = "制服"
+tag = "制服"
+[[type."4".categories.items]]
+value = "112"
+label = "體操"
+tag = "體操"
+[[type."4".categories.items]]
+value = "113"
+label = "褲襪緊身衣"
+tag = "褲襪緊身衣"
+[[type."4".categories.items]]
+value = "114"
+label = "緊縛"
+tag = "緊縛"
+[[type."4".categories.items]]
+value = "115"
+label = "女祭司"
+tag = "女祭司"
+[[type."4".categories.items]]
+value = "116"
+label = "泳裝"
+tag = "泳裝"
+[[type."4".categories.items]]
+value = "117"
+label = "迷你裙"
+tag = "迷你裙"
+[[type."4".categories.items]]
+value = "119"
+label = "日本衣服和浴衣"
+tag = "日本衣服和浴衣"
+[[type."4".categories.items]]
+value = "120"
+label = "貓耳女"
+tag = "貓耳女"
+
+[[type."4".categories]]
+cid = 5
+param = "c5"
+label = "其他"
+kind = "tag"
+[[type."4".categories.items]]
+value = "121"
+label = "高清"
+tag = "高清"
+[[type."4".categories.items]]
+value = "122"
+label = "精選綜合"
+tag = "精選綜合"
+
+[[type."4".categories]]
+cid = 9
+param = "c9"
+label = "時長"
+kind = "duration"
+[[type."4".categories.items]]
+value = "lt-45"
+label = "45分鍾以內"
+[[type."4".categories.items]]
+value = "45-90"
+label = "45-90分鍾"
+[[type."4".categories.items]]
+value = "90-120"
+label = "90-120分鍾"
+[[type."4".categories.items]]
+value = "gt-120"
+label = "120分鍾以上"
+
